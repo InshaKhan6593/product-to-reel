@@ -5,8 +5,10 @@ sys.stdout.reconfigure(encoding="utf-8"); bad = 0
 def line(ok, name, how, need=True):
     global bad
     bad += need and not ok; print(("OK       " if ok else "MISSING  " if need else "OPTIONAL ") + name + ("" if ok else "\n         " + how))
+line(sys.version_info[:2] == (3, 12), "Python 3.12", f"This is Python {sys.version_info[0]}.{sys.version_info[1]}. The package versions are tested with 3.12 only, so take that one: python.org/downloads", need=False)
+PINS = Path("requirements.txt").exists()
 for p in ("ffmpeg", "ffprobe"): line(shutil.which(p) is not None, p, "Windows: winget install Gyan.FFmpeg     Mac: brew install ffmpeg")
-for mod, pip in (("cv2", "opencv-python"), ("numpy", "numpy"), ("PIL", "pillow"), ("mediapipe", "mediapipe"), ("faster_whisper", "faster-whisper"), ("torch", "torch")): line(importlib.util.find_spec(mod) is not None, pip, f"pip install {pip}")
+for mod, pip in (("cv2", "opencv-python"), ("numpy", "numpy"), ("PIL", "pillow"), ("mediapipe", "mediapipe"), ("faster_whisper", "faster-whisper"), ("torch", "torch")): line(importlib.util.find_spec(mod) is not None, pip, "pip install -r requirements.txt" if PINS else f"pip install {pip}")
 H = Path(__file__).resolve().parent
 for m in ("face.task", "hand.task"): line((H / "models" / m).exists(), "models/" + m, "Copy the whole skill folder again, this file belongs to it")
 import reel_text
