@@ -1,0 +1,24 @@
+FIRST TRY THE FREE WAY: python <skill>/scripts/sheet.py source/sheet_final.jpg "lid.png:5" "open.jpg:5" "brush.png:9"
+It cuts the client's own photos out and puts them side by side in one scale. No letter can go wrong. The number is the real height in cm.
+Only when there is no photo on a white background, or the open pack or the texture is missing, use the texts below.
+
+THE PRODUCT SHEET, ready to use. Seedream 5.5, 21:9, 1.5K, jpeg. Price about $0.02 to $0.03. Fill in what stands in { }.
+
+=== A. From the client's photos (image_to_image, the best photo of the front first, then the open pack)
+
+Product reference sheet of exactly the product in the pictures, on a plain flat light grey background, nothing else in the picture: no hands, no people, no furniture, no props, none of the texts, arrows or badges around the product. Keep the product exactly as in the pictures: its shape, its colours, its cap and every word, line and logo of the label, letter by letter, in the same place and size. Four clean views in one row, same scale, same soft even light: 1. straight from the front, shut, standing upright, the label sharp and complete. 2. {the back or the side, only if a photo shows it. If not: the same front once more, turned a little to the left}. 3. the same product open: {what is taken off and what is under it}. The parts stand upright beside each other in their true size: {each part in cm, for a dropper: 3 cm rubber top and cap, under it 6 cm glass tube, as long as the bottle is deep}. 4. only the texture, in the same scale as the pack: {two or three small uneven dabs or drops, as big as a fingertip, and one thin smear, with colour and shine}. Exactly the same product, colour and proportions in every view. The outside is clean and dry.
+
+=== B. From words (text_to_image, for an invented product)
+
+Product reference sheet of one single product on a plain flat light grey background, nothing else in the picture: no hands, no people, no furniture, no props. The product is {what it is, colour, cm, cap}. The label is printed on the front in {colour} letters and has exactly two lines, centred: a big bold simple "{NAME}", and under it small "{what it is}". Nothing else is printed anywhere on it, no small print, no logo, no number. Then the four views as in A.
+
+=== Small print that has to be read (a claim on the box)
+
+The model writes small letters wrong ("SULPNATES", 27 December 2026). Do not draw the box again: cut it out of the client's own photo and lay it into the first column of the sheet, and its upper half once more, large, into the last column. For the edit give the client's photo of the box as second picture.
+
+=== Before going on
+
+[ ] every letter compared with the client's photo, enlarged. One wrong letter: make the sheet again, never repair it later
+[ ] does the cap fit the neck, does the glass reach nearly to the bottom, is the pack as big as a hand says
+[ ] the texture lies there as it should lie on her skin: small, uneven, no perfect ball, no swirl
+[ ] no photo of the open pack? Ask the client. Nobody guesses how a pack opens

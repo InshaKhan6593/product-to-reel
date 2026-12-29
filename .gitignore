@@ -1,0 +1,18 @@
+# keys never go to GitHub
+.env
+.env.*
+.claude/settings.local.json
+# the client's own work and big files stay on their computer
+campaigns/*
+!campaigns/lessons.md
+*.mp4
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.m4a
+*.wav
+__pycache__/
+*.pyc
+.DS_Store

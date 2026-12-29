@@ -1,0 +1,312 @@
+{
+ "rooms": [
+  {
+   "id": "glass_shower",
+   "group": "bathroom",
+   "words": "in a bright white-tiled bathroom with a glass shower door, ceiling spotlights and a towel over the door behind",
+   "times": [
+    "morning",
+    "evening"
+   ]
+  },
+  {
+   "id": "pink_bath",
+   "group": "bathroom",
+   "words": "in a small bathroom with old pink tiles, a small window and a crowded shelf behind",
+   "times": [
+    "morning",
+    "evening"
+   ]
+  },
+  {
+   "id": "black_tiles",
+   "group": "bathroom",
+   "words": "in a bathroom with glossy black tiles, a towel rail and a plant on the edge of the tub behind",
+   "times": [
+    "evening"
+   ]
+  },
+  {
+   "id": "mirror_cabinet",
+   "group": "bathroom",
+   "words": "beside an open bathroom cabinet full of small plain bottles, beige tiles behind",
+   "times": [
+    "morning",
+    "evening"
+   ]
+  },
+  {
+   "id": "shower_curtain",
+   "group": "bathroom",
+   "words": "in a rented bathroom with a striped shower curtain, a towel rail and a frosted window behind",
+   "times": [
+    "morning"
+   ]
+  },
+  {
+   "id": "gallery_wall",
+   "group": "living room",
+   "words": "in a living room with a wall full of mismatched framed prints, a slanted ceiling and an armchair behind",
+   "times": [
+    "day",
+    "evening"
+   ]
+  },
+  {
+   "id": "fan_and_window",
+   "group": "living room",
+   "words": "in a high living room with a dark ceiling fan, a big window and a leather sofa behind",
+   "times": [
+    "day",
+    "morning"
+   ]
+  },
+  {
+   "id": "sofa_plants",
+   "group": "living room",
+   "words": "sitting on a cream sofa with a large leafy plant and long light curtains behind",
+   "times": [
+    "day",
+    "morning"
+   ]
+  },
+  {
+   "id": "chandelier",
+   "group": "living room",
+   "words": "in an old flat with a brass chandelier and an open kitchen behind",
+   "times": [
+    "evening"
+   ]
+  },
+  {
+   "id": "sun_stripes",
+   "group": "living room",
+   "words": "in front of a plain wall with the shadow of a window frame, a dark painting at the edge",
+   "times": [
+    "morning",
+    "day"
+   ]
+  },
+  {
+   "id": "led_curtain",
+   "group": "bedroom",
+   "words": "in a bedroom with a heavy dark curtain, a hanging plant and a chest of drawers behind",
+   "times": [
+    "evening"
+   ]
+  },
+  {
+   "id": "headboard_lamps",
+   "group": "bedroom",
+   "words": "in a neat bedroom with a grey headboard, two bedside tables and two botanical prints behind",
+   "times": [
+    "evening",
+    "morning"
+   ]
+  },
+  {
+   "id": "quilt_bed",
+   "group": "bedroom",
+   "words": "in a bedroom with an unmade bed under a red and white patchwork quilt, a white door and a ceiling fan behind",
+   "times": [
+    "morning",
+    "evening"
+   ]
+  },
+  {
+   "id": "clothes_rack",
+   "group": "bedroom",
+   "words": "in a small bedroom with an overfull clothes rack, a cap on a hook and boxes on top of the wardrobe behind",
+   "times": [
+    "morning",
+    "day",
+    "evening"
+   ]
+  },
+  {
+   "id": "attic",
+   "group": "bedroom",
+   "words": "under a slanted wooden attic ceiling with a skylight, a low bed and books on the floor behind",
+   "times": [
+    "morning",
+    "evening"
+   ]
+  },
+  {
+   "id": "stairs",
+   "group": "hallway",
+   "words": "in a hallway with a wooden staircase, coats on hooks and an open front door letting in daylight behind",
+   "times": [
+    "day",
+    "morning"
+   ]
+  },
+  {
+   "id": "glass_door_hall",
+   "group": "hallway",
+   "words": "in a long white hallway with black framed glass doors and small ceiling lights behind",
+   "times": [
+    "day",
+    "evening"
+   ]
+  },
+  {
+   "id": "open_doors",
+   "group": "hallway",
+   "words": "in front of an open door with a coat on it, we see through it into the kitchen",
+   "times": [
+    "evening"
+   ]
+  },
+  {
+   "id": "walk_in_wardrobe",
+   "group": "wardrobe",
+   "words": "in a walk-in wardrobe with rows of coloured clothes, handbags on a shelf and a small ceiling light behind",
+   "times": [
+    "day",
+    "evening"
+   ]
+  },
+  {
+   "id": "bulb_mirror",
+   "group": "wardrobe",
+   "words": "in a small messy bedroom with a dressing table full of brushes, an unmade bed and a chair with clothes on it behind",
+   "times": [
+    "evening"
+   ]
+  },
+  {
+   "id": "bottle_shelf",
+   "group": "wardrobe",
+   "words": "in front of a white shelf crowded with plain unlabelled bottles, jars and a folded towel",
+   "times": [
+    "day",
+    "morning"
+   ]
+  },
+  {
+   "id": "breakfast",
+   "group": "kitchen",
+   "words": "at a small kitchen table with a coffee mug, a fridge with magnets and a window at the side",
+   "times": [
+    "morning"
+   ]
+  },
+  {
+   "id": "fridge",
+   "group": "kitchen",
+   "words": "in a narrow kitchen beside a fridge covered with magnets, wooden cupboards behind",
+   "times": [
+    "morning",
+    "evening"
+   ]
+  },
+  {
+   "id": "parked_car",
+   "group": "car",
+   "words": "in the driver's seat of a parked car, grey headrest, side window with rain drops and soft daylight",
+   "times": [
+    "day",
+    "morning"
+   ]
+  },
+  {
+   "id": "open_wardrobe",
+   "group": "bedroom",
+   "words": "in an ordinary bedroom with an open wardrobe full of clothes on hangers and an unmade bed behind",
+   "times": [
+    "morning",
+    "day"
+   ]
+  }
+ ],
+ "hair": [
+  {
+   "id": "slick_bun",
+   "words": "{col} hair slicked back into a tight low bun"
+  },
+  {
+   "id": "claw_clip",
+   "words": "{col} hair twisted up in a big claw clip with loose strands"
+  },
+  {
+   "id": "puffy_band",
+   "words": "{col} hair held back by a puffy pink headband"
+  },
+  {
+   "id": "bow_band",
+   "words": "{col} hair held back by a white towelling headband with a bow"
+  },
+  {
+   "id": "towel",
+   "words": "hair wrapped in a coloured towel turban"
+  },
+  {
+   "id": "wet_back",
+   "words": "wet {col} hair combed back"
+  },
+  {
+   "id": "fringe_half_up",
+   "words": "long {col} hair half up with curtain bangs"
+  },
+  {
+   "id": "star_clips",
+   "words": "straight {col} hair parted in the middle with two small star clips"
+  },
+  {
+   "id": "blow_dry",
+   "words": "freshly blow-dried shoulder-length {col} hair"
+  },
+  {
+   "id": "braid",
+   "words": "{col} hair in a loose side braid"
+  },
+  {
+   "id": "curls_loose",
+   "words": "loose natural {col} curls"
+  },
+  {
+   "id": "ponytail",
+   "words": "{col} hair in a high ponytail with a satin scrunchie"
+  },
+  {
+   "id": "short_tuck",
+   "words": "short {col} hair tucked behind one ear"
+  }
+ ],
+ "nails": [
+  "short bare nails",
+  "long glossy red nails",
+  "almond-shaped milky pink nails",
+  "short dark brown nails, one chipped",
+  "french tips",
+  "long chrome nails",
+  "short nails with tiny painted cherries"
+ ],
+ "jewel": [
+  "gold hoops and two layered thin gold necklaces",
+  "small pearl earrings and a watch",
+  "three silver rings and a cord necklace",
+  "a stack of gold bracelets and a locket",
+  "tiny studs and a single thin chain",
+  "chunky gold earrings and rings on both hands",
+  "no jewellery, a hair tie on her wrist"
+ ],
+ "face": [
+  "clear even skin, in the light make-up she wears to work, brushed-up brows",
+  "clear even skin, natural make-up that is already a few hours old",
+  "clear even skin with a few freckles, in the light make-up she wears to work"
+ ],
+ "thing": [
+  "holding a coffee mug",
+  "pushing her sleeve up",
+  "holding a hand mirror low in front of her chest",
+  "counting on her fingers",
+  "one hand reaching towards the camera, blurred",
+  "dabbing her chin with a folded towel",
+  "opening her palms while she talks",
+  "chin resting on her hand, elbow on the table",
+  "putting an earring in",
+  "one finger pulling her cheek a little"
+ ]
+}
