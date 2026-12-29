@@ -1,6 +1,6 @@
 # Studying a product before anybody writes an ad
 
-One study for each product, saved with it and used for every order. It decides how different the ads can be: without real buyers all ads say the same.
+One study for each product, saved in `products/<name>/product.md` and used for every order. `known.py` says if there is one already. It decides how different the ads can be: without real buyers all ads say the same.
 
 ## In this order
 

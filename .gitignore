@@ -11,6 +11,7 @@ campaigns/*
 *.jpeg
 *.png
 *.webp
+!products/*/sheet*.jpg
 *.m4a
 *.wav
 __pycache__/
