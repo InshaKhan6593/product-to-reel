@@ -8,22 +8,27 @@ Open this page before any idea, with or without a reference reel. It does not te
 
 Think in this order. Each answer depends on the one before, so the same recipe looks different for every product.
 
-1. **What can we SEE with this product?** Something runs, melts, stretches, dries, shines, changes colour, sticks, comes off. Or nothing at all. This decides more than anything else, because a reel is watched, and mostly without sound at first.
-2. **What does the buyer say or doubt** before she buys? From the study, in her words.
-3. **Which reason to keep watching fits both?** Read the recipes below. Usually two or three are possible. Look up reels with this reason (`reels.py find --why ...`) and see how differently they solve it.
-4. **What is her first picture?** It shows the question of the recipe before she says a word. A hidden eye asks "what is under there?". A dirty pad asks "what happened?".
-5. **What do her hands do the whole time?** One job that belongs to the product and never waits for the words.
-6. **When does the product come, and how?** Early when it is the thing that changes. Late when she first talks about something else.
-7. **What did our last ads do?** `different.py map` shows it. Not the same reason to watch, first picture or hand job again. Our first nine ads used only four reasons (something changes, facts, help, less is enough), and five of them began with something green or wet on her face. None used what people liked most: kind truths, stories, lists. That is a likely reason why they felt alike, although the women and rooms were different.
+1. **Which category and kind is it, whatever it is called?** `python <skill>/scripts/reels.py find "<its name>"` says its category, where it goes, its job, and which reels help. It says "I do not know"? Then look at the product and tell it in the data's own words (`--where`, `--job`, `--out`). Too thin? Say so to the user, and watch running ads of this kind first (`research.md`).
+2. **What can we SEE with this product?** Something runs, melts, stretches, dries, shines, changes colour, sticks, comes off. Or nothing at all. This decides more than anything else, because a reel is watched, and mostly without sound at first.
+3. **What does the buyer say or doubt** before she buys? From the study, in her words.
+4. **Which reason to keep watching fits both?** Read the recipes below. Usually two or three are possible. Look up reels with this reason (`reels.py find --why ...`) and see how differently they solve it.
+5. **What is her first picture?** It shows the question of the recipe before she says a word. A hidden eye asks "what is under there?". A dirty pad asks "what happened?".
+6. **What do her hands do the whole time?** One job that belongs to the product and never waits for the words. The reels from step 1 show the real moves for this pack and this place.
+7. **When does the product come, and how?** Early when it is the thing that changes. Late when she first talks about something else.
+8. **What did our last ads do?** `different.py map` shows it. Not the same reason to watch, first picture or hand job again. Our first nine ads used only four reasons (something changes, facts, help, less is enough), and five of them began with something green or wet on her face. None used what people liked most: kind truths, stories, lists. That is a likely reason why they felt alike, although the women and rooms were different.
 
 Then say it in one sentence: "**We stay because** ..., **we see** ..., **and it can only be this product because** ...". If another product fits into the sentence just as well, the idea is still too general.
 
 ## The data
 
-`reels.jsonl` has 118 real reels (27 December 2026, `reels.py check` counts them). one per line, all in the same form. The tables below were counted when it had 97. It grows with every reel we study. Search in it, do not read it from top to bottom:
+`reels.jsonl` has 247 real reels with 502 products in them (30 December 2026, `reels.py check` counts them), one reel per line, all in the same form. `running_ads.jsonl` has 41 adverts with the same answers. The tables below were counted when it had 97. **R134 to R262 were chosen for the hands,** to fill the weak categories: 68 of these 129 have no word in them (`voice`: "nobody talks"). Learn the moves from them, and how to talk from the others. "Seen in" at the recipes names reels up to R133, the newer ones come with `find --why`. It grows with every reel we study. Search in it, do not read it from top to bottom:
 
 ```
-python <skill>/scripts/reels.py find serum                   every reel with a serum, the best liked first
+python <skill>/scripts/reels.py find "brow lamination"       which kind it is and the reels that help, whatever name the shop uses
+python <skill>/scripts/reels.py find --where lips --out jar  a product nobody knows by name, told in the data's words
+python <skill>/scripts/reels.py categories --short           all 28 categories, what we have in them and what is too thin
+python <skill>/scripts/reels.py sort list.csv                a list of new videos: which category does each one belong to
+python <skill>/scripts/reels.py words                        the words for place, job, pack, tool, move and what we see
 python <skill>/scripts/reels.py find --why "a side" --n 5    one reason to stay, solved in different ways
 python <skill>/scripts/reels.py find "from below"            how hands bring the pack in
 python <skill>/scripts/reels.py reasons                      the table below, counted again
@@ -33,6 +38,7 @@ Without Python, `grep 'eye' reels.jsonl` does the same, only longer to read.
 
 | Field | What it says |
 |---|---|
+| `products` | **one entry for each product in the reel.** `kind`: our one word for it, with its `category` from the tree. `where` it goes, its `job` for the buyer, how it comes `out` of the pack, what it is put `on` with, the `move` of the hands, what we `see`, and `also`: other names people use. "only shown" and "not put on": nobody uses it, so it teaches no move |
 | `voice` | "she talks": her lips move with the words. "laid over": her lips are shut, the voice came later. "both": a bit of each. Our format is the first one, so look there for how somebody talks and moves at the same time |
 | `hook.first_picture`, `hook.opening` | what we see at second 0, and what kind of first sentence it is |
 | `why_we_stay` | hidden, change, test yourself, story, truths, list, help, a side, less is enough, used up, routine, first try, haul, facts |
@@ -44,7 +50,13 @@ Without Python, `grep 'eye' reels.jsonl` does the same, only longer to read.
 | `pace` | changes of picture in 10 s, longest piece, words a second, first hand on the face |
 | `reaction` | likes per 100 plays, plays per follower, and whether the views look bought. Only from Instagram: on TikTok people like far more often, so those numbers stay empty |
 
-First pictures, hands and `feels_real` were seen and written by hand, the pace was measured by a program. No names, no words of the creators are in it, and none belong into an ad.
+**The tree: `categories.json`.** 5 areas, 28 categories, 113 kinds, more than 700 names. The categories are the ones real shops use: seven lists compared on 30 December 2026 (Google's product list, TikTok Shop, Sephora, Ulta, Space NK, Lookfantastic, Cult Beauty), nearly all of them stand in six or seven of the seven. It also has kinds we have no reel of, then `find` says so and shows what comes nearest. Shops also sort by concern (spots, dry skin, dark circles) and by ingredient. That belongs to what she says, not to what her hands do, so it is not in the tree.
+
+**New data finds its category by itself, and then you look.** `reels.py look` puts the products she names into the draft, with category, place, job and names. Tested with 129 reels it had never seen (30 December 2026): from her words alone the main category was right in 76 %, with the text under the video in 85 %, so give it along: `look ... --text "..."`. She often does not name what her hands use, and names things that are not there. From titles alone (`sort`) only about one in seven could be placed. A product nobody knows: `reels.py newkind`.
+
+**What `find` puts first:** the same kind of product, then the same place and job, then another product with the same pack or tool, only for the hands. In every step first the reels that are about the product (up to three kinds in the reel). In a whole make-up or routine each one is there for a second or two.
+
+First pictures, hands and `feels_real` were seen and written by hand, `products` too (30 December 2026, looked at again over the whole length of the reel), the pace was measured by a program. No names, no words of the creators are in it, and none belong into an ad.
 
 ## What people reacted to
 
@@ -109,7 +121,7 @@ They want its effect, not a copy. Break it down in the same form as the data, be
 
 1. **Get the file.** A public link: `yt-dlp` saves the video, if it is installed. Otherwise ask the user for the video itself. Keep it in the working folder.
 2. **Look:** `python <skill>/scripts/reels.py look <video> <folder>` makes boards of the whole reel (two pictures a second, her words under them, a red line at every cut), `words.txt`, and `draft.json` with the pace measured. Look at every board. For the second in which the pack comes in or something is shown: `reels.py near <video> <folder> 5.2`, because half a second hides how it happens.
-3. **Fill in `draft.json`** in your own words. For `why_we_stay` ask: at which second would I have scrolled on, and what stopped me? If none of the reasons fits, you have found a new one. Give it a name and a recipe on this page. `feels_real` is what you saw, never what would sound nice.
+3. **Fill in `draft.json`** in your own words. First `products`, one entry for each product she uses or shows, also the ones she never names: the hands teach something there too. What she names stands in the draft already, check it. Take the words that `look` prints (or `reels.py words`), a new word only when none fits. Look over the whole length, not only the first seconds. You cannot tell? Write "unknown", never a guess. A kind the tree does not have: `reels.py newkind`, with the other names people use for it, that is how it is found later. For `why_we_stay` ask: at which second would I have scrolled on, and what stopped me? If none of the reasons fits, you have found a new one. Give it a name and a recipe on this page. `feels_real` is what you saw, never what would sound nice.
 4. Say in two or three sentences what carries it, what only decorates it, and what we cannot take: results on skin that nobody had, "no filter", friends and years that do not exist.
 5. Then go through "What to keep, what to change" for the product.
 6. **It is longer than your video?** Then do not squeeze it. Keep the mechanism and its answer, and leave out what only decorates it, mostly her own story and the second proof. **You only have still pictures or a description?** Say what you could not see, for example the cuts or how she sounds.

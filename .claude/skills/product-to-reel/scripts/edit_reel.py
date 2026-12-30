@@ -231,7 +231,9 @@ def make(path):
     if log[0]: sys.exit("hands.md is not filled in for the seconds " + ", ".join(log[0]))
     for r in log[1]: print(f"  LOOK  second {r[0]}: {r[4]}")
     p = json.loads(path.read_text(encoding="utf-8")); src = d / p["source"]; out = d / p["out"]; c = cv2.VideoCapture(str(src)); fps = c.get(5); import cuts as C
-    own = [t for t in C.find_cuts(str(src))[0] if t < p["to"]]; words = json.loads((d / p["words"]).read_text(encoding="utf-8")) if p.get("words") else []; Z = p.get("zooms") or [dict(at=0, zoom=1.0, why="back")]
+    small = lambda x: cv2.cvtColor(cv2.resize(x, (180, 320), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY).astype(float); one, two = c.read()[1], c.read()[1]; c.set(1, 0); flash = one is not None and two is not None and np.abs(small(one) - small(two)).mean() > 15
+    if flash: print("  the very first picture does not fit the second one (scrambled label, other pose): the second one is shown twice, the sound stays")      # 2 of 8 takes, 30 December 2026
+    own = [t for t in C.find_cuts(str(src))[0] if .1 < t < p["to"]]; words = json.loads((d / p["words"]).read_text(encoding="utf-8")) if p.get("words") else []; Z = p.get("zooms") or [dict(at=0, zoom=1.0, why="back")]
     for z in Z[1:]:
         k = next((t for t in own if abs(t - z["at"]) < .13), z["at"]); z["at"] = (round(k * fps) - .5) / fps          # exactly on a cut of the take, or there is a flash
     L = layers(p, words, own, light(src, Z, fps)) if p.get("style") else []
@@ -241,6 +243,7 @@ def make(path):
     for k in range(n):
         ok, f = c.read(); t = k / fps
         if not ok: break
+        if k == 0 and flash: f = two
         pic = view(f, zoom_at(Z, t)); draw(pic, L, t, fps); run.stdin.write(pic.tobytes())
         if k % max(1, round(fps / 2)) == 0: s = cv2.resize(pic, (180, 320), interpolation=cv2.INTER_AREA); cv2.putText(s, f"{t:.1f}", (4, 312), 0, .4, (0, 255, 255), 1); shots.append(s)
     run.stdin.close()

@@ -20,8 +20,14 @@ def load(name):
     extra = re.search(r"^(Voice: .*|Quiet after: .*|Cut to: .*)$", t, re.M)
     return head, {k: part(k) for k in ("first", "edit", "text")}, extra[1] if extra else "", f
 def slots(parts): return list(dict.fromkeys(re.findall(r"\{([A-Z_0-9]+)\}", " ".join(parts.values()))))
+def spare(t, need):
+    """The owner's rule, 30 December 2026: made one second longer than words and hands need, 24 s becomes 25 s. Late hands use up that second and not her last sentence. The edit cuts it off."""
+    end = need + 1; head = [m for m in re.finditer(r"^SHOT \d+ \| [\d.]+-([\d.]+)s", t, re.M)][-1]; a, b = head.span(1); t = t[:a] + f"{end:.1f}" + t[b:]
+    last = [m for m in re.finditer(r"^- [\d.]+ to [\d.]+ s: .*$", t, re.M)][-1]; t = t[:last.end()] + f"\n- {need:.1f} to {end:.1f} s: {common()['SPARE']}" + t[last.end():]
+    t = re.sub(r"until the last frame(?=[^\n]*: \")", f"until {need:.1f} s", t); return t.replace("talking all the time from the first frame to the last,", f"talking all the time from the first frame until {need:.1f} s,")
 def fill(path):
-    path = Path(path); v = json.loads(path.read_text(encoding="utf-8")); head, parts, extra, _ = load(v["prompt"]); v = {"LENGTH": head["length"], **v}
+    path = Path(path); v = json.loads(path.read_text(encoding="utf-8")); head, parts, extra, _ = load(v["prompt"]); need_s = int(head["length"]); v = {"LENGTH": need_s + 1, **v}
+    if need_s + 1 > 30: sys.exit(f"{need_s} s and one spare second are more than the 30 s the video model can do. Take something out")
     need = slots(parts); missing = [s for s in need if not v.get(s)]; unknown = [k for k in v if k.isupper() and k not in need]
     if missing: sys.exit("Still empty: " + ", ".join(missing))
     if len(str(v.get("cast", "")).split()) < 6: sys.exit("Still empty: cast. What does the product need on her, does she need it, does a phone see it at once? (people.md, Cast her for the product)")
@@ -29,8 +35,8 @@ def fill(path):
     put = lambda s: re.sub(r"\{([A-Z_0-9]+)\}", lambda m: str(v[m[1]]).upper() if m[1] == "NAME" else str(v[m[1]]), s); d = path.parent
     (d / "FIRST_PICTURE.txt").write_text(put(parts["first"]) + "\n\nNOT: " + common()["NOT"] + "\n", encoding="utf-8")
     if parts["edit"]: (d / "EDIT.txt").write_text(put(parts["edit"]) + "\n", encoding="utf-8")
-    top = f"# {v.get('title', d.name)}\n\nBuilt from the prompt `{v['prompt']}` (original {head['original']}, status {head['status']}). {head['length']} s, ${int(head['length']) * .04:.2f} at $0.04 a second.\nEdited on purpose: yes\n" + (extra + "\n" if extra else "") + "".join(f"{k}: {v[k.lower()]}\n" for k in ("Cast", "Outfit", "Room", "Hook") if v.get(k.lower())) + "Pictures in this order: first picture with the product, product sheet. Nothing else.\n\n"
-    (d / "PROMPT.md").write_text(top + "```text\n" + put(parts["text"]) + "\n```\n", encoding="utf-8")
+    top = f"# {v.get('title', d.name)}\n\nBuilt from the prompt `{v['prompt']}` (original {head['original']}, status {head['status']}). {need_s} s and one spare second at the end: make it with {need_s + 1} s, ${(need_s + 1) * .04:.2f} at $0.04 a second.\nEdited on purpose: yes\n" + (extra + "\n" if extra else "") + "".join(f"{k}: {v[k.lower()]}\n" for k in ("Cast", "Outfit", "Room", "Hook") if v.get(k.lower())) + "Pictures in this order: first picture with the product, product sheet. Nothing else.\n\n"
+    (d / "PROMPT.md").write_text(top + "```text\n" + spare(put(parts["text"]), need_s) + "\n```\n", encoding="utf-8")
     r = subprocess.run([sys.executable, str(HERE / "preflight.py"), str(d / "PROMPT.md")], capture_output=True, text=True, encoding="utf-8", errors="replace"); print((r.stdout + r.stderr).strip())
 def main():
     sys.stdout.reconfigure(encoding="utf-8"); a = sys.argv[1:] or ["help"]

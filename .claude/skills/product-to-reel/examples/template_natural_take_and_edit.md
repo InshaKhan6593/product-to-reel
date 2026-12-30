@@ -9,7 +9,7 @@ The plan before this one started with an open bottle in one hand and the dropper
 Hook: what is that | picture asks "what is running down her hand?" | words ask "is this vitamin C or salad oil?" | answer at 12 s
 Outfit: linen_shirt, light green, because it is morning, she has just grabbed it, and the white bottle stands out in front of it.
 Room: green_tiles, because it is a bright morning bathroom with a window and no other video had it.
-Applying: method A, into the palm, then both hands (`references/applying.md`). 18 s, one cut, **$0.72**. 
+Applying: method A, into the palm, then both hands (`references/applying.md`). 18 s and one spare second (newer than the video, `references/video.md`), one cut, **$0.76**. 
 Inputs in this order: first frame, product sheet with the shut and the open bottle. The woman: `references/people.md`. Needs the brand's yes: "this kind of vitamin C only mixes with oil" (THD is an oil-soluble form, the pack lists only oils) and the salad joke.
 
 | Cut at | On the word | Reason | Why here |
@@ -21,8 +21,8 @@ Inputs in this order: first frame, product sheet with the shut and the open bott
 Style `colour_key`. 0 s title "vitamin C... / or SALAD OIL?" above her hair, captions at the same time. "Because it's running": second title no, only captions. "up and out": **how**, green. "only mixes with oil": three small steps nearer, **strong**. "Twenty percent": **number**, blue. Last words "not for the salad": nothing, we look at her face.
 
 ```text
-One real vertical phone video, 18 seconds, as if she pressed record once. ORLA stands in her bathroom in the morning, puts a serum on and talks to a friend about it. One spot, one phone that stands still, the same framing all the time. No zoom, no camera moves, no close-ups cut in. Only one small jump cut at 10.2 seconds, in the middle of a sentence: after it the place, the distance and the light are exactly the same.
-THE MOST IMPORTANT THING: ORLA is talking all the time from the first frame to the last, one long run of talk that goes straight on over the cut. Her lips and jaw move with every word. This is not a voice-over. She is not presenting a product.
+One real vertical phone video, 19 seconds, as if she pressed record once. ORLA stands in her bathroom in the morning, puts a serum on and talks to a friend about it. One spot, one phone that stands still, the same framing all the time. No zoom, no camera moves, no close-ups cut in. Only one small jump cut at 10.2 seconds, in the middle of a sentence: after it the place, the distance and the light are exactly the same.
+THE MOST IMPORTANT THING: ORLA is talking all the time from the first frame until 18.0 s, one long run of talk that goes straight on over the cut. Her lips and jaw move with every word. This is not a voice-over. She is not presenting a product.
 @Image1: ORLA, the exact first frame of the video and how she looks all the time. About 35, square face with a strong jaw, chin-length dark brown hair, a thin gold chain, a crumpled light green linen shirt with the sleeves rolled up, a bright bathroom with a window, a green towel and green tiles behind her. Her skin with exactly the colours it has in this picture, forehead and chin paler, cheeks and nose a little warmer.
 @Image2: the product sheet. ONE small white bottle with a white ribbed cap with a rubber bulb, once shut and once open, and its cap with the clear glass dropper. The serum is a thin clear oil. Take only the product from this picture. The words on the label are printed on it, they never change and are never mirrored: "BRAND", "NAME", "20% THD VITAMIN C".
 HOW SHE SPEAKS: 35 years old, from Cork, a soft Irish accent, dry and suspicious, then amused at herself. Ordinary chatting, thoughts joined with and and so, small ups and downs, no announcer voice, a bit loud as if her friend is in the next room, the same loudness from the first word to the last. Quiet bathroom sound under the voice all the time.
@@ -38,13 +38,14 @@ CAMERA: normal view as in @Image1.
 - 8.4 to 10.2 s: one flat hand strokes across her forehead from the middle to the side, the other hand is open beside her face and moves with her words.
 ORLA says, her mouth clearly moving and never covered: "Is this vitamin C, or salad oil? Because it's running off my hand, look at it. Okay, hands together, and then just everywhere, up and out, and fine, it does feel nice,"
 
-SHOT 2 | 10.2-18.0s | why it is an oil
+SHOT 2 | 10.2-19.0s | why it is an oil
 CAMERA: normal view as in @Image1, the same distance.
 - 10.2 to 12.4 s: she leans in and turns her cheek at the left side of the picture to us, two fingers tap the shiny skin, then she sits back.
 - 12.4 to 14.0 s: she shrugs with one open hand, looks to the side and back to us, the other hand comes up from below with the bottle, shut now.
 - 14.0 to 16.2 s: she brings the shut bottle calmly right up to the lens, upright, label straight to us, sharp, bigger than her face for a moment. Her fingers hold it at the lower end. Nothing is turned or opened.
-- 16.2 to 18.0 s: the bottle goes down beside her chin, she shakes her head at it, the other hand strokes down her neck until the last frame.
-ORLA goes on talking until the very last frame, her mouth clearly moving and never covered: "so I looked it up, and this kind of vitamin C only mixes with oil. That's why. Twenty percent, Brand. So no, not for the salad."
+- 16.2 to 18.0 s: the bottle goes down beside her chin, she shakes her head at it, the other hand strokes down her neck.
+- 18.0 to 19.0 s: her last word is over. Nothing new happens, she stays as she is and looks at us calmly, lips together.
+ORLA goes on talking until 18.0 s, her mouth clearly moving and never covered: "so I looked it up, and this kind of vitamin C only mixes with oil. That's why. Twenty percent, Brand. So no, not for the salad."
 
 LOOK: plain phone video, the light of @Image1 from one side, her face normally bright, the other cheek and the room a little darker, her skin keeps the colours of @Image1, slight noise. No beauty filter.
 SOUND: ORLA's live voice close to the phone, wet palms, soft strokes on skin, quiet bathroom air between the words all the time. No music, no captions, no text.

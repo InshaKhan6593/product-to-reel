@@ -70,6 +70,6 @@ Brand names in the examples of the skill are invented or changed. The only pictu
 | `campaigns/<brand>/<idea>/` | everything of one advert, `final.mp4` is the finished one |
 | `campaigns/lessons.md` | what you said |
 | `products/<name>/` | the study and the product sheet of each product |
-| `.claude/skills/product-to-reel/` | what Claude knows: studies of 118 real reels, 93 more videos for the body, 33 running adverts, 53 real women, twelve ready prompts, the problems we had and what solves them |
+| `.claude/skills/product-to-reel/` | what Claude knows: studies of 247 real reels sorted by kind of product, 93 more videos for the body, 41 running adverts, 53 real women, thirteen ready prompts, the problems we had and what solves them |
 
 **Something new from us?** `git pull`. Your own folder `campaigns` stays as it is.

@@ -29,6 +29,10 @@ Words that worked: how people title such videos ("get unready with me", "things 
 
 **`learn.py` keeps only videos with a hand on the face.** Right for creams, wrong for body lotion, lips and eyebrows: it threw all body reels away, and for a long time we did not notice that there were none (26 December 2026). For these make boards of everything that was found, choose by eye, then `reels.py look`.
 
+**What the fourth search brought** (30 December 2026, 45 searches in two rounds, $0.21, for the weak categories): 357 reels, 314 between 8 and 100 seconds, **129 kept**. For the hands take the silent ones too (`--all`): make-up, lips, masks and nails are shown, not told. **Short words win:** "mascara", "body oil", "peeling gel", "how to apply sunscreen" brought ten each, "body lotion dry skin", "mascara short lashes", "body oil after shower" none. Nothing at all for "hand cream" and "body lotion" in both rounds. Look at strips of nine pictures first, 20 videos on one board, that is quick. Left out by eye: doctors, AI, brand films, everybody who could be under 18. Several creators had the same paid script (the search for the pimple patch): take two of them, not five.
+
+**A link is free.** `yt-dlp` loads public TikTok and Instagram links and adverts from Meta's Ad Library (`https://www.facebook.com/ads/library/?id=...`) without Apify. Apify is only needed to find them.
+
 **What the third search brought** (26 December 2026, 11 searches, $0.051): 92 reels, 26 with speech, 8 worth studying. Body 6 of 14 with speech, brows 15 of 35, eyes 6 of 14, lips 1 of 29. Three searches found nothing at all: "body lotion routine dry skin", "body cream that actually works", "under eye routine tired eyes".
 
 **`learn.py` can call a laid-over voice "talking"**, because it only sees that her mouth is not always the same. `reels.py look` counts how often her lips open, trust that one.

@@ -1,6 +1,6 @@
 # One product, many different ads
 
-Contents: How people do it · The same product four times · New ad or version · An ad is these choices · The way we work · Accounts · Who talks · Four stages · What she may say · Studying a product · Where this comes from
+Contents: How people do it · The same product four times · New ad or version · An ad works: multiply it · An ad is these choices · The way we work · Accounts · Who talks · Four stages · What she may say · Studying a product · Where this comes from
 
 The owner, 26 December 2026: variation has to come from angles and from a study of the product, not from the imagination of the writer. And: "we don't want to end up with the same script and the same video".
 
@@ -52,9 +52,31 @@ MIRRA, a skin tint that comes out white. `prompts.py ideas tube white tinted --p
 | What changes | the idea: her moment, the reason, why we stay, the first picture, the person, the build, the end | only the opening: first picture, first sentence, title |
 | When | always first | only when an ad has worked, two or three openings for it. **Worked** means numbers: more people still watching after 3 seconds and at the end than with the other reels of the same account at the same age, for a paid advert more sales for the money. The owner's "I love it" is taste, important, but not this |
 | Where | every account gets its own | stays in the account of its ad, or in paid tests |
-| Costs | a new woman and a new take | today a whole new take. Making only the first seconds new is planned and not tried yet |
+| Costs | a new woman and a new take | from free to a whole new take, see "An ad works: multiply it". Making only the first seconds new is not tried yet |
 
 **Not a new ad:** the same words with another face, another room or outfit, another title, font or music, the same story in other words, the same film in another size.
+
+## An ad works: multiply it
+
+The user says "this one works, give me more of it", "multiply", "versions of the same ad". Looked up on 29 December 2026 in Higgsfield's Ad Multiplier and Arcads' tools, prices asked at fal.
+
+1. **Ask where the versions will run:** paid ads, the same account, or another one. And ask for the numbers of the ad.
+2. **Write one sentence: "This ad works because ...".** What stands in it stays in every version. For the brow ad: one brow done, one flat, the second goes up in front of us.
+3. **Look what is weak.** Many leave in the first 3 seconds: new openings. They leave in the middle: a new cut. They watch to the end and do nothing: a new ending. It was good for weeks and gets weaker: another character and room. No numbers: three new openings first.
+4. **Three to five versions, only one change in each,** otherwise nobody knows what made the difference. Show them with the reason and the price.
+
+| Way | How | Price for 24 s | Good for |
+|---|---|---|---|
+| Other text | `edit_reel.py` with another title | free | paid ads. For Instagram it is the same video |
+| New cut | the strongest moment as picture over her first sentence, her voice runs on untouched | free | paid ads |
+| New opening or ending | only 4 to 5 s new: a new first picture of her in the same room, `reference-to-video`, her own untouched voice as @Audio1, joined at a cut between two sentences | about $0.25 | the first thing to try, same account and paid ads. **Not tried yet, say so** |
+| Shot again | the same ready prompt, new `values.json`: another character, room, clothes, her own words for the same plan | about $1.10 | another account, or when people know the old one |
+| Swapped in the old video | `meta/muse-video-2/video-to-video`, then the old sound put back untouched | about $1.92, the old video is counted too | only when movement and voice have to stay. **Not tried yet** |
+
+- **Another account never gets the same video,** also not with other text. It gets "shot again" with other words, or a new idea.
+- Instagram's trial reels are good for testing openings: they go to people who do not follow yet.
+- Not ten "different customers" who say the same sentence. Versions run as ads of the brand, with the AI label.
+- Each version gets a card with `version_of`, and is checked like a new ad.
 
 ## An ad is these choices
 

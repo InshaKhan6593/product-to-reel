@@ -26,7 +26,7 @@ if "--client" in sys.argv:
         if N and f.suffix in (".md", ".py", ".json", ".jsonl", ".txt"):
             x = y = f.read_text(encoding="utf-8")
             for a, b in N["json" if f.suffix in (".json", ".jsonl") else "text"]: y = y.replace(a, b)
-            if y != x: (K / r).write_text(y, encoding="utf-8", newline="\n")
+            if y != x or b"\r" in f.read_bytes(): (K / r).write_text(y, encoding="utf-8", newline="\n")
     for a, b in (("README.md", "README.md"), ("CLAUDE.md", "CLAUDE.md"), ("mcp.json", ".mcp.json"), ("requirements.txt", "requirements.txt"), ("gitignore.txt", ".gitignore")): shutil.copy2(S / "client" / a, out / b); n += 1
     if "--products" in sys.argv:                                          # only product.md and the sheets, nothing else from these folders
         for d in sorted(Path(".").glob(sys.argv[sys.argv.index("--products") + 1])):

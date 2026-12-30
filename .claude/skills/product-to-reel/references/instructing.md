@@ -151,7 +151,7 @@ A clear oil needs none of this, and a mask that stays on may keep its colour.
 
 **Why she hurried:** a video ends on its last second, whatever happens before. Brushing took 7.1 s and not the 6.4 we had written. So 21 words had to fit into 4.1 s (5 a second), then the name into 1.8 s. The model does not read letter by letter, it makes the sound that usually comes, and a name nobody knows breaks first. One wrong take: a strong hint, no proof.
 
-**So:** 1. the shot with the name lasts 3 s or more and has 7 words at most. 2. A job of the hands gets the time it really took last time, not the time we wish. 3. The shot before the name is not full. 4. `preflight.py` stops a hurried name before we pay, `takewords.py` stops a wrong one after it. 5. Said wrong anyway: the reel ends before it, name and "link below" as text, or a new ending of 4 s with her own voice as @Audio1 ($0.16).
+**So:** 1. the shot with the name lasts 3 s or more and has 7 words at most. 2. A job of the hands gets the time it really took last time, not the time we wish. 3. The shot before the name is not full. 4. `preflight.py` stops a hurried name before we pay, `takewords.py` stops a wrong one after it. 5. One spare second at the end of every video (`video.md`, Numbers). 6. Said wrong anyway: the reel ends before it, name and "link below" as text, or a new ending of 4 s with her own voice as @Audio1 ($0.16).
 
 ## Not tried yet, worth a test
 

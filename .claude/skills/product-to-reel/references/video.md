@@ -41,7 +41,8 @@ The owner decided it on 26 December 2026 for body lotion, because all real reels
 
 ## Numbers
 
-- About 3.5 words a second, 3 when both hands work. A shot is as long as its words or its hands, whichever takes longer. The last shot gets about one second more after the last word, for the edit. If words and hands do not fit, take words away.
+- About 3.5 words a second, 3 when both hands work. A shot is as long as its words or its hands, whichever takes longer. If words and hands do not fit, take words away.
+- **One spare second at the end, always** (owner, 30 December 2026: "keep margin of 1 second, for example a video takes 24 seconds, keep the generation time 25"). Add up what words and hands need, then make the video one second longer, 29 + 1 at most. The last line of the last shot is this second: "24.0 to 25.0 s: her last word is over. Nothing new happens, she stays as she is and looks at us calmly, lips together", and she talks "until 24.0 s", not "until the last frame". **Why:** her hands often take longer than planned, but the video still ends on time, so the last sentence got squeezed (Eleni 0.7 s late, Gwen 2 s). Now the spare second gets squeezed. `prompts.py fill` adds it, `preflight.py` stops a prompt without it. It is no excuse for a tight plan: known times of the hands stay as they are. In the edit it is the calm end after her last word (`editing.md`, "The end"). Not tried in a video yet.
 - No shot under 1.5 s. At most 14 steps in 30 s. A new hand action every 1 to 2 s.
 - **A ready prompt keeps its own 2 to 5 cuts.** For a prompt written new: 0 to 2 cuts in 18 s, one piece lasts 8 to 10 s, one view. The model can do it: Niamh 10 s, Dana 10.8 s in one piece. Inside a piece a line with a time every 1.5 to 2.5 s (`unedited.md`).
 - About 3.2 words a second is the middle of the natural ones, with one or two stops of half a second.
