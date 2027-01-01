@@ -2,7 +2,9 @@
 
 For products on the body, and whenever the voice is laid over. From 92 real reels, looked at shot by shot on 27 December 2026, 27 of them for the body. The owner asked for it after our KNEES reel: one view for ten seconds, "too slow and bad".
 
-**Live talking for the face keeps its own rules (`unedited.md`).** This page is the other form: many short views, one voice that runs through.
+**Live talking for the face keeps its own rules (`unedited.md`).** This page is the other form: several short views, one voice that runs through.
+
+**No extra product shots** (owner, 31 December 2026, about a body lotion advert: "this video is good", but not the two pictures of only the pump and only a leg). With "B-roll" they mean: **she is in front of the camera and puts it on, her lips shut, and her voice lies over it.** So from the table below take the views in which she does something: pack in her hand, first stroke, further away, another part of the body, she looks at us. Leave out a pack, a pump or a leg that is there alone.
 
 ## The numbers
 

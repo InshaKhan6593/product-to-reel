@@ -1,6 +1,6 @@
 # The hook: why a thumb stops
 
-Contents: First of all: a calm pose, not comedy · What we compared · How a hook is built: three layers in one second · Seven patterns · Finding it for a product: five questions · The test before a hook picture is shown · The first use of this page · The three hook pictures
+Contents: First of all: a calm pose, not comedy · What we compared · How a hook is built: three layers in one second · From the product to the first picture · Seven patterns · Finding it for a product: five questions · The product does not have to be there yet · The test before a hook picture is shown · One picture or three
 
 ## First of all: a calm pose, not comedy
 
@@ -21,7 +21,7 @@ Six poses that come back in real reels (by eye):
 |---|---|---|
 | **Cheek to the light** | Head turned and tipped, one cheek to the window, eyes back to us, two fingers at the jaw | Cream or serum on the cheek, shine |
 | **Both hands at the face** | Fingertips beside the product on both cheeks, eyes steady | Anything that is rubbed in next. **Best for our takes, both hands are ready** |
-| **Head on her hand** | Elbow on the table, fingers in the hair, head tipped far | Advice, a calm opinion, dressed nicely |
+| **Head on her hand** | Seen in real reels. **Not for us:** ours with an elbow on a table came out posed, the owner sorted them out as AI (`people.md`) | - |
 | **Hands in the hair** | Both arms up at the temples or behind the head, eyes down or shut | Morning, evening, headband |
 | **Eyes down** | Dots on the face, she looks at herself in the phone, lips shut | Dots, masks |
 | **One finger at the place** | Finger under the eye or on the cheek, very near | A problem, eye cream |
@@ -67,6 +67,32 @@ The owner, 26 December 2026, about our Fussy reel: **"No one is going to stop he
 
 **Decide what she waits for, and when she gets it.** A riddle ("what is that?") is answered late, best in the last third. A doubt gets its yes or no early, and then she stays to see why. A demonstration shows its result as soon as the hands are done. Write the second of the answer into the hook line. (We once wrote "never before second 8" here, without any proof.)
 
+## From the product to the first picture
+
+The first picture is the last thing one decides, not the first. In this order, and each step is one written sentence:
+
+1. **The question.** What does she have to want to know after the first sentence of the script? Write it as she would ask it.
+2. **Five plain facts about this product:** its colour, its form, how it moves, what it does on skin in ten seconds, what people do wrong with it. Underline the two a stranger would not believe.
+3. **What was there. Look at the real first pictures, not only at the sentences about them,** when the videos are on this computer. `start.py` shows the first pictures of our own adverts and four from the catalogue. Ours are taken. From the real ones take the reason why somebody stays.
+4. **Ten pictures in one line each,** quickly, also silly ones. What would be unfinished with this product? What in the wrong place? What is a trace of it? What looks wrong and is right? Cross out the first three, others had them too. Cross out what needs a thing beside her, her hands and the product.
+5. **One is left** when the same picture could not stand in an advert for another product, when her hands can really do it at home, and when something in it is about to happen.
+6. **Write it exactly:** how near, each hand with its side of the picture and its job, also the hand one does not see ("her other hand is not in the picture", or a second arm comes in from somewhere), where the pack is and how big against her face, what lies on her skin and where there is none, eyes, mouth, calm.
+   **The pose in words, always in this order** (the owner, 1 January 2027: "fix your way of describing the pose that we want, don't send a reference"):
+
+   | | Say | Example that came out right at once |
+   |---|---|---|
+   | 1 | from where we see her, where her face is | "Seen from a little above as before, her face in the same place and size as in image 1" |
+   | 2 | **both** arms: where is each elbow, which way does each forearm go | "each elbow is low at its own lower corner of the picture, each forearm goes up on its own side" |
+   | 3 | **both** hands: how high, which side, all fingers seen | "both her own hands are at the height of her mouth, one to the left and one to the right of her face, both seen completely" |
+   | 4 | the job of the hand at the left side | "between her thumb and fingers a small bottle, tipped a little, a hand's width away from her cheek" |
+   | 5 | the job of the hand at the right side | "her thumb and the first two fingertips touch lightly at the edge of her own jaw" |
+   | 6 | what stays free, then eyes and mouth | "No arm is in front of her body, nothing covers her face" |
+
+   Never what an arm does **not** do, never an arm behind the other one, never "hangs down" together with "not in the picture". Read it once and draw each arm with your finger from shoulder to hand: does every one arrive? No picture of somebody else is sent for the pose.
+7. **The first two seconds:** what moves? If nothing can, it is a photo.
+
+Her face stays calm in all of this, see above. The patterns below say why pictures like that work. They are for thinking, not for choosing from.
+
 ## Seven patterns
 
 | Pattern | Thought | First picture | Words | Real models |
@@ -89,6 +115,24 @@ For a brand 1, 2 and 7 are the best: the product itself is the hook. For a talke
 4. What looks wrong but is right? (too much, too shiny, only half the face)
 5. At which point of the action does everybody want to see the next second? **That is the first frame.**
 
+## The product does not have to be there yet
+
+The owner, 1 January 2027: **"It is not necessary to always have the product in the first frame."** Counted on the catalogue, by the second in which the product is first seen:
+
+| Reels with a million views or more | Not in the first picture | There from the start |
+|---|---|---|
+| Serums, 21 | **12** | 9 |
+| All kinds, 77 | **34** | 43 |
+
+Of our own 35 first pictures nearly all had the product or a trace of it, 23 the pack itself. That alone makes adverts look alike.
+
+What was there instead, seen in strong serum reels: a finger that pushes or points at one place on bare skin, and the drop lands exactly there one to three seconds later · the finished skin, and somebody asks about it · a face in the middle of a story about what somebody said · two sides of the same face that are not alike · foam or something else all over the face.
+
+- **Decide it each time:** does the product ask the question, or does it give the answer? If it is the answer, leave it out of the first picture.
+- Then it comes within about one to four seconds, **at the same place the first picture showed**. An advert may not forget it for longer.
+- In the plan `edit` stays empty, and `continuity` says from which second the pack is there. The video still gets the product sheet.
+- What the first picture shows must be true for the product: dry or dull in the light is fine, a spot that fades or skin that lifts is a promise (`selling.md`).
+
 ## The test before a hook picture is shown
 
 **First: which real reel starts like this?** Name it (R number, or the video) and look at its first frame again before you write the prompt. No reel of this kind starts like that? Then it is our own idea, the owner hears that before anything is paid, and there is a seen one beside it to choose from. A good grade from a model that only read the script says nothing about the picture.
@@ -98,6 +142,7 @@ Make it as small as a stamp (120 pixels wide) and answer:
 - [ ] **Without the words:** what do I want to know? Write it as a question. If there is none: new picture.
 - [ ] **Without the picture:** do the words ask the same question, without giving away more than you want to at this second?
 - [ ] **Does every thing in the picture make sense?** An open bottle: where is its cap, its dropper? The owner asked exactly this about our first picture B. Either the dropper is in her hand and used right now, or the bottle is shut, or it is not in the picture.
+- [ ] **Count her hands: two, or one and no second arm at all.** An arm that one sees ends in a hand that one sees. Tamsin's second arm went behind the first one and ended in nothing, we called it "possible", the owner: "where is the second hand in the hook frame". Anatomy that has to be explained is wrong (`hookpose.py` counts). Why it happened: the pose said "her other arm hangs down, its hand is not in the picture", and a fixed sentence at the end of every edit said that her forearms come up from a low elbow. So both arms came up and ended at the one hand that was allowed. The fixed sentence is changed. Before sending, read the whole edit once: does any line say something else about the same arm?
 - [ ] Is something on her skin, or is something about to happen?
 - [ ] Does her face or the action fill at least half of the picture?
 - [ ] **Is her face calm?** Lips shut or just apart, brows level, head turned or tipped, a hand on skin or hair. No comedy face, no advert smile (`hookpose.py`).
@@ -110,10 +155,6 @@ Write it above the prompt: `Hook: unfinished | picture asks "will it drip off?" 
 
 **Never:** she holds the pack next to her face and smiles. "Things I love at 48". A greeting. A pretty empty room. A result as a promise ("cleared my skin in 7 days"), a before and after picture, a made-up comment. Strong reels do some of these, a brand with an AI woman may not.
 
-## The first use of this page
+## One picture or three
 
-For a vitamin C serum that is an oil, three women, three patterns: **A** two lines of oil run down her cheek, a finger comes to catch the drop, "why is my vitamin C an oil?". **B** the dropper over a palm at the lens, one heavy drop about to fall into a running puddle of oil, her suspicious face behind it, "vitamin C... or salad oil?". (The first version had an open bottle without its dropper: "where is the dropper?") **C** very near, both hands squash her oily cheeks, lips like a fish, "don't rub it!". Next to the old picture, small as a stamp, all three win. B leads best into the applying: palm, palms together, both cheeks.
-
-## The three hook pictures
-
-**Only for an idea that is written new.** A ready prompt brings its own first picture from a real reel, there one is made. For each new idea we make **three first pictures with different patterns**, put them side by side with their words, small and large, and the owner picks. It costs about $0.09 and decides more than anything else.
+**Three in words, one as a picture** (owner, 1 January 2027: right at the first attempt, "not like we generate and reject"). When the owner asks for a choice, we make **three first pictures with different patterns**, put them side by side with their words, small and large, and the owner picks. It costs three edits and decides more than anything else.

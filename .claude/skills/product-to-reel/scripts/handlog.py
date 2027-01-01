@@ -2,6 +2,7 @@
 Makes large pictures of her hands only (hands_1.jpg ...) and hands.md with one line for each second. Fill in every line by looking at the pictures.
 edit_reel.py does not make the reel before hands.md is filled in.
 Why: 26 Dec 2026, the owner saw at once that a woman screwed at a bottle that was already open. All frames had been looked at, but small, and nobody had asked whether it makes sense."""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import sys
 from pathlib import Path
 import cv2, numpy as np

@@ -4,7 +4,7 @@ Contents: 1. One hand holds, one hand works · 2. Drops on both sides, then both
 
 Taken from real reels and pins, each looked at twice a second with the words of that moment. 391 videos were checked by machine on 25 December 2026, 84 of them show somebody who talks while the hands put something on the face. All 84 were looked at on boards, 32 of them closely, twice a second with the words. These cards are what is unique in them. Times are what the real ones did.
 
-**How to use it.** Choose by product in the table, take two cards that differ in hook, place and hands, and look into `lessons.md` and the last campaigns which ones were used last. Follow one card from start to end, do not mix five. New are our woman, room, product and every word. Never copy the creator's words, face or whole scene.
+**How to use it.** These cards show what hands can do, second by second. They are not a menu for an advert: the heart and the script come first (`memory.md`). Then look in the table which cards have your kind of pack, and learn from two of them how the hands work. `made.py list` shows what was used last. New are our woman, room, product, opening and every word. Never copy the creator's words, face or whole scene.
 
 **What is the same in nearly all of them**
 
@@ -107,7 +107,7 @@ Taken from real reels and pins, each looked at twice a second with the words of 
 
 ## 10. Tired, taking it all off
 
-**For:** balm, oil, brush. **Ours: `examples/nell_balm`, `examples/dana_brush_gel`.** Night, robe or old T-shirt. Starts with her state, rubs with closed eyes for 7 s and talks about a bad habit, hand over the lens at the end.
+**For:** balm, oil, brush. Night, robe or old T-shirt. Starts with her state, rubs with closed eyes for 7 s and talks about a bad habit, hand over the lens at the end.
 
 ## 11. Lazy day, away with the rest
 
@@ -222,7 +222,7 @@ Taken from real reels and pins, each looked at twice a second with the words of 
 
 ## 24. The shoulder does the showing
 
-**For:** body lotion, oil. **Ours: `examples/leah_lotion_shoulder`.** Reads the pack, then turns one shoulder to the light, strokes upper arm, a pause where we only look.
+**For:** body lotion, oil. Reads the pack, then turns one shoulder to the light, strokes upper arm, a pause where we only look.
 
 ## 25. "Remember" and a finger on the spot
 

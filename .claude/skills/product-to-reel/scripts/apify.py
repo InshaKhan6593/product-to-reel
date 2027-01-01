@@ -1,4 +1,5 @@
 """Run an Apify actor with a hard cost cap and save its rows.   python apify.py <actor> <input.json> <out.json> <max_usd>"""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import json, os, sys, time, urllib.error, urllib.request
 from pathlib import Path
 def token():

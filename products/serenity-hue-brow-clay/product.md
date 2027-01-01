@@ -40,17 +40,35 @@ Link: https://serenityhue.com/products/brow-lamination-clay
 
 Five of five: full dark brows, forehead free, face very near. Four of five: no white bits, it stays. The longest: one brow done, the other one flat, then it is brushed up in front of us.
 
-## Adverts that exist, do not tell them again
+## Facts to start from
 
-**One brow done:** two different brows, the tin, a bit on the brush, the second brow goes up. The best one so far.
+- TAKEN: one brow is done and the other one still hangs
+- TAKEN: no white bits
+- TAKEN: it says lamination, but it is not the treatment from the salon
+- the tin is made without any plastic
+- once it is open it is good for a year
+- one of the two clays in it is kaolin, the clay that porcelain is made of
+- castor oil, argan oil, shea and coconut: it reads like a mask for the hair and is for the brows
+- it has no colour, so it fills no gaps. Who has hardly any hairs needs a pencil
+- at lunch they hang again, whatever she brushed them up with
+- she cannot stand the feeling of gel on her brows
+- nearly everybody takes too much, and then it crumbles
+- it is matt, so nobody sees that there is something on them
+- the brush is not in the tin, one needs a small one of one's own
+- between two appointments it keeps the brows from the salon in shape
 
-## Free ideas
+### Where they come from
 
-| Idea | Buyer | First picture | One sentence |
-|---|---|---|---|
-| **Before the kettle** | no time | the kettle steams behind her, one brow still hangs | "this takes less time than the kettle" |
-| **White bits** | tried brow soap | she scrapes white flakes out of an old brush | "if your brows are snowing by eleven, this isn't that" |
-| **Not the salon** | loves the look | the lid at the lens, she covers the word lamination | "it says lamination, but nobody touches your eyebrows" |
-| **Who it is not for** | unsure | very near, she looks at us, one brow up | "if you've got no eyebrow hair, scroll on, this won't help you" |
-
-Ready prompt that fits: `one_brow`.
+| Fact | Source |
+|---|---|
+| the tin is made without any plastic | shop page: packaged in 100% plastic-free materials |
+| once it is open it is good for a year | shop page: 12 months after opening |
+| one of the two clays in it is kaolin, the clay that porcelain is made of | shop page for the kaolin, the porcelain is general knowledge |
+| castor oil, argan oil, shea and coconut: it reads like a mask for the hair and is for the brows | shop page |
+| it has no colour, so it fills no gaps. Who has hardly any hairs needs a pencil | shop page: clear. Said honestly |
+| at lunch they hang again, whatever she brushed them up with | buyers of this kind |
+| she cannot stand the feeling of gel on her brows | a buyer of brow soap |
+| nearly everybody takes too much, and then it crumbles | buyers and makers of brow soap. Ask the brand how much is right |
+| it is matt, so nobody sees that there is something on them | shop page |
+| the brush is not in the tin, one needs a small one of one's own | shop page, the brush is sold extra |
+| between two appointments it keeps the brows from the salon in shape | shop page: for laminated, tinted or naturally groomed brows |

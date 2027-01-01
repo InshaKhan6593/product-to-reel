@@ -26,7 +26,7 @@ All 84 real talking reels, finished, first 30 seconds, and our finished reels co
 | Ellie, running serum, the one the owner loved | 3.3 | 5.3 s |
 | Bethan, Beth, Kate | 2.3 to 2.4 | 6.0 to 6.6 s |
 
-Only 6 of the 79 change as seldom as our Ellie or less. The calmest one talks for 10.7 s without a cut (no. 51). While her hands work on her face, a real piece lasts 1.0 to 2.4 s. So our long rubbing in one piece is **our own choice**: the owner asked for a natural take with 0 to 2 cuts on 25 December, from eight chosen reels. It is not how most real reels look, and on 26 December the owner said that our videos do not feel like the ones we learned from. Until they decide, `unedited.md` stays as it is.
+Only 6 of the 79 change as seldom as our Ellie or less. The calmest one talks for 10.7 s without a cut (no. 51). While her hands work on her face, a real piece lasts 1.0 to 2.4 s. So our long rubbing in one piece is **our own choice**, because a cut there makes the product disappear (`applying.md`). Everywhere else our adverts cut more since 27 December: 2 to 5 times in 24 s, each with a reason, and the owner called them "insane" and "amazing".
 
 **What is not the difference:** how much she comes nearer and goes back. Real reels: 1.2 to 1.5 times, ours 1.2 to 1.4. So it is not the distance, it is that nothing is left out: our raw videos run 10 to 17 seconds in one piece, with all of the rubbing and fetching in it, real reels show 1 to 2 seconds of each step and cut to the next one.
 
@@ -43,16 +43,16 @@ Rare, about 8 of 375 reels, nearly all of them silent routines. No effect, she d
 
 ## For our reels
 
-We have one take and 0 to 2 cuts (`unedited.md`). So:
+We have one take with 2 to 5 cuts in an advert, none to two in a post (`unedited.md`). So:
 
 1. **The plain small cut stays the normal one.** Same place, same distance, her voice goes on, the next step is done. Best in the middle of a movement: the hand that moved before moves after.
 2. **The hand over the lens, once, where something has to change that the model does badly:** the last colour disappears, the pack is put away, make-up is gone. Put it after the end of a sentence, 0.2 to 0.4 s, because we do not see her lips there.
 3. **It is also the best place to join two parts** when a video is made in two pieces (`instructing.md`).
 
-In the plan it is the field `turn` of the second shot. The last action of the shot before brings the hand up, the first action after it takes the hand away:
+In the plan these are two lines in `moves`: the last one of the shot before brings the hand up, the first one after it takes the hand away:
 
 - before: "her open hand comes up to the lens until only its skin fills the picture"
-- `turn`: "for a blink only the skin of her palm, then the hand goes away to the side"
+- at the cut: "for a blink only the skin of her palm, then the hand goes away to the side"
 - after: "the hand goes away, her cheeks are clean with a soft shine, both hands are empty"
 
 **Not tried yet with our video model.** Look at it frame by frame the first time: fingers near a lens can go wrong.

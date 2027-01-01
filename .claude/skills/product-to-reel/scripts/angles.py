@@ -1,5 +1,6 @@
 """How does she sit in the picture, and how deep is the room? Twice a second, first N seconds.   python scripts/angles.py seconds video|picture ...
 roll = head tipped to a shoulder, yaw = turned to the side, pitch = up or down, in degrees. room = the part of the upper half that is not her."""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import sys, json; sys.modules["tensorflow"] = None; sys.modules["jax"] = None  # not needed, loads for 30 s
 import cv2, numpy as np, mediapipe as mp
 from pathlib import Path

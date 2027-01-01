@@ -4,6 +4,7 @@
   python sheet.py source/sheet_final.jpg "both.png:5:0.5,0,1,1"        only a part of a photo: left, top, right, bottom from 0 to 1
 Needs photos with a plain white or see-through background, most shops have them. Other background: it stops, then prompts/sheet.txt (Seedream, about $0.03).
 On the sheet belong: the pack shut from the front, the open pack with what is inside, the tool she uses, and for serums and creams how it looks on skin."""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import sys
 from pathlib import Path
 import cv2, numpy as np

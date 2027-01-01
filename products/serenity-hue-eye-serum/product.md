@@ -43,22 +43,33 @@ Link: https://serenityhue.com/products/snow-lift-peptide-under-eye-serum
 
 What is in it, right after the problem · ten seconds without a word, she just puts it on, one joke as text · patches go on while she talks about what is in them.
 
-## Adverts that exist, do not tell them again
+## Facts to start from
 
-**The cold ball:** the ball huge at the lens, teaspoons in the freezer, she rolls it and pats.
+- TAKEN: the metal ball is cold
+- TAKEN: teaspoons in the freezer against puffy eyes
+- TAKEN: somebody says you look tired, although she slept
+- snow algae is in it, something that really grows in snow
+- caffeine is in it, the same as in the cup beside it
+- her concealer rolled into little bits, because she could not wait until the serum had sunk in
+- the page says to pat it in with the ring finger, of all fingers
+- eight millilitres, it goes into the clear bag at the airport
+- nobody's fingers go into a jar, the ball puts it on
+- she works nights and puts it on when everybody else has breakfast, it stands beside the milk
+- she has tried many of these and says: nice and cold, but nothing else happened
+- it is for the morning and for the night, and the night is the one everybody skips
+- it is made of glass, one hears it when it is put down
 
-## Free ideas, each with three openings
+### Where they come from
 
-| Idea | Buyer | Product first | Problem first | Hands first | View |
-|---|---|---|---|---|---|
-| **What is in it** | reads labels | "A biomedical scientist made this." | "Do you know what's in your eye cream?" | her finger goes down the box | box at the lens |
-| **Before concealer** | concealer creases | "This goes on before your concealer." | "Does your concealer roll into little bits?" | rolls, waits, then concealer | one eye very near |
-| **Out of the fridge** | night shift | "This lives next to my milk." | "I finish work when you have breakfast." | the fridge opens, her hand comes in | out of the fridge |
-| **The hotel** | travels | "Eight millilitres, it fits in the bag." | "No freezer in a hotel, so no teaspoons." | the bag of liquids, she takes it out | from above |
-| **The ring finger** | pulls at her skin | "There's a right way to use this ball." | "Stop rubbing your eyes like that." | wrong way in the air, then right | from the side, near |
-
-**Script that is written and not made, "What is in it"** (woman of 33, desk by the window, she reads the pink box from very near):
-
-> A biomedical scientist made this, for the skin under your eyes, so I had a look at what's in it. Peptides. Caffeine, that's the one for puffiness. And snow algae, which really does grow in snow, I looked it up. It's in glass, with a metal ball, so nobody's fingers go in a jar. Clean skin, roll it under, pat it, done, morning and night. And it's light, it doesn't sit there. Peptide Snowlift, by Serenity Hue. I'll put it below.
-
-Ready prompts that fit: `cold_ball`, `read_box` (with a sheet of the box).
+| Fact | Source |
+|---|---|
+| snow algae is in it, something that really grows in snow | shop page and box |
+| caffeine is in it, the same as in the cup beside it | shop page and box |
+| her concealer rolled into little bits, because she could not wait until the serum had sunk in | most common complaint of buyers of this kind. Shop page: let it sink in before make-up |
+| the page says to pat it in with the ring finger, of all fingers | shop page |
+| eight millilitres, it goes into the clear bag at the airport | bottle and box |
+| nobody's fingers go into a jar, the ball puts it on | bottle |
+| she works nights and puts it on when everybody else has breakfast, it stands beside the milk | a nurse who bought another roller. Her own habit, no instruction of the brand |
+| she has tried many of these and says: nice and cold, but nothing else happened | bad reviews of other rollers |
+| it is for the morning and for the night, and the night is the one everybody skips | shop page for the first half, the second half is our own idea |
+| it is made of glass, one hears it when it is put down | bottle and box |

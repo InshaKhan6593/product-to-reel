@@ -1,22 +1,26 @@
 # Telling the video model what to do
 
-Muse Video 2 on fal: `meta/muse-video-2/reference-to-video`, 720p, 9:16, 4 to 30 s, $0.04 a second (a discount, look at the price each time). Inputs: `duration`, `resolution`, `aspect_ratio`, `reference_image_urls` in the order of the @Image numbers, `prompt`. Describe her voice. **A new woman gets no voice sample,** only words about her voice. **A woman who comes back** gets her own untouched sound as `reference_audio_urls`, @Audio1: tried twice, it works (Holly, a new beginning for her take, and Ellie in a new room with her 14 s sample: "Yes, that's Ellie"). It takes about 5 to 10 minutes. Never send the same job twice.
+**HappyWan on fal** (owner, 1 January 2027): `alibaba/happy-wan/reference-to-video`. `fill` writes the whole order into `VIDEO_JOB.json`, only the two picture links are put in: first picture, then product sheet. **Send exactly this order.** Without `resolution` the service makes 1080p for double the price, without `aspect_ratio` it guesses the format. It takes 2 to 45 s and 25,000 characters, so nothing of our prompt is left out. All settings stand in one place, `prompts/video_model.json`.
 
-Start from a ready prompt (`prompt_library.md`). Only for a prompt written new: copy the block order from `examples/template_natural_take_and_edit.md`, then change woman, room, product and words.
+**We have not made a video with it yet.** Everything measured on these pages comes from Muse Video 2 (until 1 January 2027). The form of the prompt is the same, the makers of HappyWan describe it nearly word for word like ours (`instructing.md`, "What the makers of HappyWan say"). So look at the first takes twice as carefully: lips while she applies, hands after a cut, the label, the brand name. What is different is written here.
+
+Describe her voice. **A new woman gets no voice sample,** only words about her voice. **A woman who comes back** gets her own untouched sound as `reference_audio_urls`, @Audio1: tried twice, it works (Holly, a new beginning for her take, and Ellie in a new room with her 14 s sample: "Yes, that's Ellie"). Never send the same job twice.
+
+`prompts.py fill` puts the blocks below together from the plan in `values.json`. What you write are the shots: read two ready prompts first to see how exact they are (`prompt_library.md`).
 
 ## The blocks, in this order
 
 1. **One line:** real front-camera phone video, length, vertical, who she is and what she is busy with, cuts at which seconds, "always the same place and the same light". **Then the feeling:** "as if she pressed record once. One phone that stands still, the same framing all the time. No zoom, no camera moves, no close-ups cut in." The whole first line is in `unedited.md`.
 2. **THE MOST IMPORTANT THING:** she is talking all the time, one long run of talk that goes straight on over every cut, her lips open and close on every word, this is not a voice-over, she tells a friend, she is not presenting.
 3. **HOW SHE SITS AND LOOKS:** body and face turned about twenty degrees to one side, head tipped a little, eyes on her hands or away most of the time. HER HANDS ARE NEVER STILL.
-4. **REFERENCES:** @Image1 is the exact first frame, with everything to keep. @Image2 is the product sheet: "Take only the product from this picture", the words on the label, "printed on it, they never change".
+4. **REFERENCES:** "Use @Image1 as the first frame", with everything to keep. "Use @Image2 only for the product", the words on the label, "printed on it, they never change", "the same one in every shot".
 5. **HOW SHE SPEAKS:** age, city, accent, one word for the mood, "quick ordinary chatting, thoughts joined with and and so, one or two very short stops when she looks at something, small ups and downs, no announcer voice, a bit loud, as if her friend is in the next room, the same loudness from the first word to the last". Quiet room sound under the voice all the time.
-6. **SHOTS:** `SHOT 1 | 0.0-3.0s | name`, then **`CAMERA: ...`** (how near, from where, what is sharp, what is not in the picture), then lines `- 0.0 to 1.4 s: what each hand does`, then `NAME says, her mouth clearly moving and never covered: "..."`.
+6. **SHOTS:** `SHOT 1 | 0.0-3.0s | name`, then **`CAMERA: ...`** (how near, from where, what is sharp, what is not in the picture), then lines `- 0.0 to 1.4 s: what each hand does`, then `NAME says on camera, her mouth clearly moving and never covered: "..."`. **This line stands in every shot, above all where her hands put the product on.** Said only once at the top, her lips stayed shut during the whole applying (Tamsin, in parts Jada, 1 January 2027).
 7. **HOW SHE MOVES, LOOK, SOUND, CONTINUITY.**
 
 ## When the voice is laid over (body products)
 
-The owner decided it on 26 December 2026 for body lotion, because all real reels we have that show it on the skin do it: her lips stay shut, her own voice tells it. Everything for the face stays live talking, with one exception: the ready prompts `morning_steps` (proven) and `morning_drops`, where the hands work step by step near to the lens.
+The owner decided it on 26 December 2026 for body lotion, because all real reels we have that show it on the skin do it: her lips stay shut, her own voice tells it. The face talks live. Her voice laid over while she applies is right for the face too, when it is planned: `start.py --voice laid-over`, like the ready prompts `morning_steps` (proven) and `morning_drops`. What is wrong is half of each by chance.
 
 **Picture and voice come out of one take.** The video model makes both, so nobody needs a second voice tool and nobody cuts or changes the sound. We know that it can: in a face reel her lips stayed shut for 9.5 s while her voice went on, there by mistake (Holly, 25 December 2026). On purpose it worked at the first try: lips shut in all 288 frames (Jo, 26 December 2026).
 
@@ -41,11 +45,20 @@ The owner decided it on 26 December 2026 for body lotion, because all real reels
 
 ## Numbers
 
-- About 3.5 words a second, 3 when both hands work. A shot is as long as its words or its hands, whichever takes longer. If words and hands do not fit, take words away.
-- **One spare second at the end, always** (owner, 30 December 2026: "keep margin of 1 second, for example a video takes 24 seconds, keep the generation time 25"). Add up what words and hands need, then make the video one second longer, 29 + 1 at most. The last line of the last shot is this second: "24.0 to 25.0 s: her last word is over. Nothing new happens, she stays as she is and looks at us calmly, lips together", and she talks "until 24.0 s", not "until the last frame". **Why:** her hands often take longer than planned, but the video still ends on time, so the last sentence got squeezed (Eleni 0.7 s late, Gwen 2 s). Now the spare second gets squeezed. `prompts.py fill` adds it, `preflight.py` stops a prompt without it. It is no excuse for a tight plan: known times of the hands stay as they are. In the edit it is the calm end after her last word (`editing.md`, "The end"). Not tried in a video yet.
-- No shot under 1.5 s. At most 14 steps in 30 s. A new hand action every 1 to 2 s.
-- **A ready prompt keeps its own 2 to 5 cuts.** For a prompt written new: 0 to 2 cuts in 18 s, one piece lasts 8 to 10 s, one view. The model can do it: Niamh 10 s, Dana 10.8 s in one piece. Inside a piece a line with a time every 1.5 to 2.5 s (`unedited.md`).
-- About 3.2 words a second is the middle of the natural ones, with one or two stops of half a second.
+**Last known prices, looked up on 1 January 2027. Ask the service with exactly your order before you name one:**
+
+| | Price |
+|---|---|
+| Video, HappyWan, 720p | $0.05 a second with the discount of this day, 25 s are $1.25. Without it $0.10, 25 s are $2.50. Nobody says how long the discount lasts |
+| A new woman, Krea 3 | $0.03 |
+| One edit, Seedream 5.5 | $0.042 with one picture, $0.054 with two |
+| **An advert with a new woman** | **about $1.35, without the discount about $2.60** |
+
+This is the only place with prices. Other pages point here.
+
+- **3.1 to 3.7 words a second,** in the applying nearer to 3.1, with one or two stops of half a second. More than 3.75 is stopped. The shot with the brand name 2.7 to 3.2. A shot is as long as its words or its hands, whichever takes longer. One spare second comes after the last word, `fill` adds it. If words and hands do not fit, take words away.
+- No shot under 1.5 s, whole seconds for the whole video. At most 14 steps in 30 s. A new hand action every 1 to 2 s.
+- **Cuts:** the approved videos have 2 to 5 in 24 s, each with a reason. With no reason 0 to 2 in 18 s, one piece lasts 8 to 10 s, one view. The model can do it: Niamh 10 s, Dana 10.8 s in one piece. Inside a piece a line with a time every 1.5 to 2.5 s (`unedited.md`).
 - 18 and 25 seconds both worked on the first try. 22 to 28 leaves room for the product facts.
 - **What must happen at the very end needs its own time:** first her last words, then a line of its own, "only after her last word it falls", at least 1.5 s. In the jelly reel it fell before she had spoken.
 - **The model copies the texture on the product sheet one to one,** shape and size. Look at the sheet as if it already lay on her cheek.
@@ -83,6 +96,10 @@ The owner decided it on 26 December 2026 for body lotion, because all real reels
 | A thing on the other side of the table | Her arm crosses the picture. Take the hand of that side |
 
 `python <skill>/scripts/preflight.py PROMPT.md` finds most of these. STOP must be fixed, LOOK is for your eyes.
+
+## Making one part new
+
+Planned on 26 December 2026, not tried yet, so say that. Find two quiet places in the sound before and after the mistake, so that no word is cut. The first picture of the new part is a sharp frame of the take right there. Write a prompt for this part only, with the same woman, room and light, and give her own untouched sound as @Audio1 ("only how her voice sounds, do not replay this recording"). Join picture and sound at the quiet places without changing the sound, then plan the edit again. If the mistake is only that words and picture do not fit, first try whether a big word on the screen makes a joke of it, that is free (she said "still not falling" while it fell, and a big "it fell." made it funny).
 
 ## Honest and allowed
 

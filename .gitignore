@@ -4,6 +4,8 @@
 .claude/settings.local.json
 # the client's own work and big files stay on their computer
 campaigns/*
+made/
+women/
 !campaigns/lessons.md
 *.mp4
 *.mov

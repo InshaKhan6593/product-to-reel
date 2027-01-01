@@ -3,6 +3,7 @@
   python talkcheck.py <PROMPT.md>          or   python talkcheck.py "Oh no, it's running, and ..."
 
 The numbers are the middle half of the real ones (their first minute, words written down by a program, 26 December 2026). No real text is stored here."""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import re, sys
 from pathlib import Path
 REAL = {"words in a sentence": (8.8, 16.0), "I, I'm, my": (2.7, 8.5), "and": (2.6, 4.5), "so": (0.5, 1.7), "short forms": (2.0, 4.6)}

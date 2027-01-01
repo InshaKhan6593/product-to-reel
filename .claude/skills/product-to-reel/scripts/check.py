@@ -1,4 +1,5 @@
 """Look closely at one of our own takes.   python check.py <video> <from> <to> <fps> <out.jpg> [columns]"""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import subprocess, sys
 import cv2, numpy as np
 v, a, b, fps, out = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), float(sys.argv[4]), sys.argv[5]

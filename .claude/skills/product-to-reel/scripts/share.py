@@ -1,6 +1,7 @@
 """How much of a script is about the product?  Free.   python share.py scripts.md [--seconds 24]
 Put a mark before every part:  [P] the product: what it is, what is in it, how it goes on, how it feels, where to get it   [N] the problem it is for, or what others do   [L] anything else from her life
 One script under each line that starts with ##.  Measured on 24 adverts that keep running (references/selling.md): product 85 %, problem 8 %, anything else 0 %, half of them ask at the end."""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import re, sys
 from pathlib import Path
 def count(text, sec=24):
@@ -13,7 +14,7 @@ def count(text, sec=24):
 def judge(name, text, sec=24):
     n, g, first, parts = count(text, sec); out = []
     if g["P"] < 65: out.append(f"STOP  only {g['P']:.0f} % about the product. Adverts that keep running: 85 %, hardly one under 50 %")
-    if g["L"] > 10: out.append(f"STOP  {g['L']:.0f} % is about something else. In 23 of 24 adverts it is under 15 %, in most 0 %")
+    if g["L"] > 10: out.append(f"STOP  {g['L']:.0f} % is about something else, 10 % is our limit. In most of 24 running adverts it is 0 %, in 23 of them under 15 %")
     if first > 8: out.append(f"STOP  the product comes at {first:.0f} s. Half of the adverts have it within 3 s")
     if parts and not re.search(r"\b(link|linked|below|basket|get it|try it|look (it|them) up|find it|shop)\b", parts[-1][1], re.I): out.append("LOOK  nobody is told where to get it")
     if not n / 4.0 <= sec <= n / 3.0: out.append(f"LOOK  {n} words in {sec} s, good are {int(sec*3.1)} to {int(sec*3.7)}")

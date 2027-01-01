@@ -4,15 +4,17 @@ Contents: 1. Dabs all over · 2. One thick stripe · 3. It runs · 4. In her pal
 
 The owner, 26 December 2026: "we lack start frame variety", "please describe it", and then: "why 12, and where do these dabs come from, did you see them in actual reels?" So each card says it: **seen** in real first frames, **changed** from one, or **our own**. Looked at: 254 first frames and 72 talking reels, counted by eye. The number of cards means nothing, new ones are welcome when a real frame shows them.
 
-**How to use it.** Take the card that fits the buyer's moment and the product (`kinds.md` names some for each kind). Then write your **own** description for this ad in the same five parts, as exact as here. Two ads of one order never start alike, and none like the last ads for this product.
+**How to use it.** These cards show how exactly a first picture is described and which ones were seen in real reels. They are not a menu: first find out what this product makes one ask (`hooks.md`, "From the product to the first picture"), then read a card that works in a similar way, then write your own in the same five parts. None like an earlier advert of ours, `made.py` compares.
 
 | Part | What belongs in it | What does not |
 |---|---|---|
-| `scene.start` | the product: where it is, how much, what shape | "beautiful", "perfect", dots, peas, how she feels |
-| `scene.hands` | both hands, each one, a calm pose | the product: her first picture is made without it |
-| `scene.body` | does she stand, sit, lean in or lean back, which way are her shoulders | the room, it has its own part |
-| `scene.head` | how her head is turned, where her eyes go | a face she makes. She is always calm |
-| `scene.view` | how high, from which side, how near | a phone, a camera that moves |
+| `start` | the product: where it is, how much, what shape | "beautiful", "perfect", dots, peas, how she feels |
+| `hands` | both hands, each one, a calm pose | the product: her first picture is made without it |
+| `body` | does she stand, sit, lean in or lean back, which way are her shoulders | the room, it has its own part |
+| `head` | how her head is turned, where her eyes go | a face she makes. She is always calm |
+| `view` | how high, from which side, how near | a phone, a camera that moves |
+
+**Where it goes in the plan:** view, head, body and hands into `first_picture`, in the order of `hooks.md`, "The pose in words". The product (`start`) into `edit`. How near and from which side `start.py` has dealt already.
 
 **How real creators are there,** measured in 138 first frames with a face, 26 December 2026:
 
@@ -25,7 +27,7 @@ The owner, 26 December 2026: "we lack start frame variety", "please describe it"
 
 So in five ads: one very near, one near, two normal, one further back, and one or two with her head turned.
 
-Always: a little of the product is in the picture, both sides get their own bit before both hands rub, her lips are free, and one thing makes people ask a question. "Not yet" means our picture model has not tried this start: look at the picture before the video.
+The product may still be missing in the first picture (`hooks.md`, "The product does not have to be there yet"). When it is there: only a little of it, both sides get their own bit before both hands rub, her lips are free, and one thing makes people ask a question. "Not yet" means our picture model has not tried this start: look at the picture before the video.
 
 ## 1. Dabs all over
 
@@ -78,7 +80,7 @@ Always: a little of the product is in the picture, both sides get their own bit 
 - `start`: "a very small amount sits on the tip of her ring finger"
 - `hands`: "one ring finger is held up beside her eye, the other fingers are bent, the other hand is down"
 - `head`: "her face is turned a little away from the finger, her eyes look at us"
-- `body`: "she sits at a table and leans towards us on one elbow"
+- `body`: "she sits close to us, upright, her shoulders relaxed"
 - `view`: "We see her near, straight on, from the height of her eyes, her head and one hand in the picture"
 - **Then:** she pats it on the bone under one eye, then the same under the other. **Made:** not yet.
 
@@ -150,7 +152,7 @@ Always: a little of the product is in the picture, both sides get their own bit 
 
 ## 12. After a long day
 
-**People ask:** That has to come off **Fits:** cleanser, balm, make-up remover. `woman.make_up`: the make-up of a long day, a little smudged under both eyes.
+**People ask:** That has to come off **Fits:** cleanser, balm, make-up remover. `SKIN_LOOK`: the make-up of a long day, a little smudged under both eyes.
 **From:** changed. 2 real frames with smudged make-up. The balm on her fingers is ours. **Where:** bathroom, tiles or a cupboard behind her.
 - `start`: "a small soft piece of it sits on the fingertips of one hand"
 - `hands`: "one hand is held up beside her cheek, the fingertips together, the other hand holds her hair back"

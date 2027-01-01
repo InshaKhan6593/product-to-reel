@@ -1,0 +1,463 @@
+{
+ "about": "Sparks, no answers. start.py draws three questions, a place she comes from, an age and a temper, because whoever reads the same pages has the same first idea. The idea, the face and the opening are written new each time. lights, homes and views: how often a light comes follows 271 real people (rooms.md) and 47 reels measured on 1 January 2027, 'room' is how bright the room should measure, 0 to 100. Our own sentences, most of them not tried with the picture model yet.",
+ "starts": [
+  {
+   "id": "how much",
+   "ask": "How much of it does one need, and what does that look like on her finger or skin?"
+  },
+  {
+   "id": "how it moves",
+   "ask": "Does it run, stand, drip, foam, pull a thread, fall off the finger? What would somebody think who sees only that?"
+  },
+  {
+   "id": "done wrong",
+   "ask": "What do people do wrong with it, or in the wrong order?"
+  },
+  {
+   "id": "the forgotten place",
+   "ask": "Which place does nobody put it on, and why there of all places?"
+  },
+  {
+   "id": "the pack",
+   "ask": "What about the pack makes one ask something: its size, its colour, how it opens, what sticks out?"
+  },
+  {
+   "id": "one word on it",
+   "ask": "Which word on the label does nobody understand, and what is it in ordinary words?"
+  },
+  {
+   "id": "smell and feel",
+   "ask": "What does it smell or feel like, said honestly by somebody who is no perfumer?"
+  },
+  {
+   "id": "what is not so nice",
+   "ask": "What is really a bit annoying about it, and why does she take it all the same?"
+  },
+  {
+   "id": "the minute before",
+   "ask": "What was she doing just before, and why does it need the product now?"
+  },
+  {
+   "id": "the minute after",
+   "ask": "What can or can't she do right after it?"
+  },
+  {
+   "id": "the old way",
+   "ask": "What did people take for this until now, and what is silly about it?"
+  },
+  {
+   "id": "not for everybody",
+   "ask": "Who should not buy it? Said plainly, for whom is it then?"
+  },
+  {
+   "id": "taken for something else",
+   "ask": "What would somebody take it for who finds it on the shelf?"
+  },
+  {
+   "id": "before or after",
+   "ask": "Where does it come in the row of things on her shelf, and what goes wrong in the other order?"
+  },
+  {
+   "id": "the oddest review",
+   "ask": "Which buyer's sentence is the strangest one, not the most frequent? Start from exactly that."
+  },
+  {
+   "id": "how long it lasts",
+   "ask": "How long does one pack last, or how long does one use take? What does that number mean in her week?"
+  }
+ ],
+ "from": [
+  {
+   "from": "Scottish, from Glasgow",
+   "accent": "a soft Glasgow accent"
+  },
+  {
+   "from": "Welsh, from near Cardiff",
+   "accent": "a soft Welsh accent"
+  },
+  {
+   "from": "Irish, from Cork",
+   "accent": "a light Irish accent"
+  },
+  {
+   "from": "English, from Newcastle",
+   "accent": "a warm Newcastle accent"
+  },
+  {
+   "from": "English, from Bristol",
+   "accent": "a soft west of England accent"
+  },
+  {
+   "from": "English, from south London",
+   "accent": "a relaxed London accent"
+  },
+  {
+   "from": "London",
+   "looks": "A Black British woman with deep brown skin",
+   "accent": "a relaxed London accent"
+  },
+  {
+   "from": "Birmingham in England",
+   "looks": "A British woman of mixed Black and white family with light brown skin",
+   "accent": "a light Birmingham accent"
+  },
+  {
+   "from": "American, from Ohio",
+   "accent": "an ordinary American accent"
+  },
+  {
+   "from": "Atlanta in the US",
+   "looks": "A Black American woman with warm brown skin",
+   "accent": "a soft southern American accent"
+  },
+  {
+   "from": "San Antonio in Texas",
+   "looks": "A Mexican American woman with light brown skin",
+   "accent": "a light Texan accent"
+  },
+  {
+   "from": "Chicago in the US",
+   "looks": "A Korean American woman with light skin",
+   "accent": "an ordinary American accent"
+  },
+  {
+   "from": "Greek, from Thessaloniki",
+   "accent": "good English with a light Greek accent"
+  },
+  {
+   "from": "Italian, from Naples",
+   "accent": "good English with a light Italian accent"
+  },
+  {
+   "from": "Spanish, from Seville",
+   "accent": "good English with a light Spanish accent"
+  },
+  {
+   "from": "Portuguese, from Porto",
+   "accent": "good English with a light Portuguese accent"
+  },
+  {
+   "from": "French, from Lyon",
+   "accent": "good English with a light French accent"
+  },
+  {
+   "from": "German, from Leipzig",
+   "accent": "good English with a light German accent"
+  },
+  {
+   "from": "Dutch, from Utrecht",
+   "accent": "good English with a light Dutch accent"
+  },
+  {
+   "from": "Danish, from Aarhus",
+   "accent": "good English with a light Danish accent"
+  },
+  {
+   "from": "Polish, from Gdansk",
+   "accent": "good English with a light Polish accent"
+  }
+ ],
+ "temper": [
+  "dry and warm",
+  "quick but shy",
+  "loud and unsure",
+  "calm and cheeky",
+  "strict and funny",
+  "dreamy but exact",
+  "grumpy and kind",
+  "proud and clumsy",
+  "curious and lazy",
+  "polite and very honest"
+ ],
+ "lights": [
+  {
+   "id": "day_front",
+   "weight": 24,
+   "say": "bright ordinary daylight comes from a big window in front of her and fills the whole room, the walls behind her are as light as her face",
+   "room": [
+    55,
+    80
+   ]
+  },
+  {
+   "id": "day_side",
+   "weight": 16,
+   "say": "daylight comes from a window at one side, this half of her face is a little lighter, the room behind her is light and clear",
+   "room": [
+    45,
+    70
+   ]
+  },
+  {
+   "id": "even_white",
+   "weight": 14,
+   "say": "plain even white light in the evening, flat, no mood, the whole room is clearly lit, the lamp is not in the picture",
+   "room": [
+    45,
+    70
+   ]
+  },
+  {
+   "id": "warm_evening",
+   "weight": 12,
+   "say": "warm white evening light from one side on cream walls, everything can be seen clearly, the lamp is not in the picture",
+   "room": [
+    38,
+    58
+   ]
+  },
+  {
+   "id": "dark_front",
+   "weight": 8,
+   "say": "a dark room in the evening, only soft light from the front on her, her face normally bright",
+   "room": [
+    5,
+    28
+   ]
+  },
+  {
+   "id": "lit_behind",
+   "weight": 7,
+   "say": "white light in front of her, behind her a lit shelf or a lit bathroom cabinet, a little out of focus",
+   "room": [
+    32,
+    58
+   ]
+  },
+  {
+   "id": "low_sun",
+   "weight": 7,
+   "say": "low morning sun from one side, bright patches in the shape of a window on the wall behind her",
+   "room": [
+    35,
+    65
+   ]
+  },
+  {
+   "id": "outdoor",
+   "weight": 11,
+   "say": "plain daylight outside, no direct sun on her face, everything behind her bright",
+   "room": [
+    48,
+    80
+   ]
+  },
+  {
+   "id": "coloured",
+   "weight": 1,
+   "say": "a small coloured light somewhere behind her, normal white light on her face",
+   "room": [
+    10,
+    45
+   ]
+  }
+ ],
+ "homes": [
+  {
+   "id": "white_kitchen",
+   "say": "a small rented kitchen with white units, a fridge with magnets at one side, a window further back",
+   "lights": [
+    "day_front",
+    "day_side",
+    "even_white",
+    "warm_evening",
+    "low_sun"
+   ]
+  },
+  {
+   "id": "new_flat",
+   "say": "a new flat with white walls, a grey sofa and one big plant, a balcony door further back",
+   "lights": [
+    "day_front",
+    "day_side",
+    "even_white",
+    "warm_evening",
+    "low_sun",
+    "dark_front",
+    "coloured"
+   ]
+  },
+  {
+   "id": "old_wallpaper",
+   "say": "an old house with flowered wallpaper, a wooden door frame near her, stairs further back",
+   "lights": [
+    "day_front",
+    "day_side",
+    "even_white",
+    "warm_evening",
+    "low_sun"
+   ]
+  },
+  {
+   "id": "white_bathroom",
+   "say": "a small bathroom with white tiles, a shower curtain with a pattern, a shelf with her bottles",
+   "lights": [
+    "day_front",
+    "day_side",
+    "even_white",
+    "lit_behind",
+    "warm_evening"
+   ]
+  },
+  {
+   "id": "coloured_bathroom",
+   "say": "an older bathroom with pink or green tiles and a glass shelf, a towel over the door",
+   "lights": [
+    "day_front",
+    "day_side",
+    "even_white",
+    "lit_behind",
+    "warm_evening"
+   ]
+  },
+  {
+   "id": "attic",
+   "say": "a bedroom under a sloping roof, a roof window, a clothes rail",
+   "lights": [
+    "day_front",
+    "day_side",
+    "even_white",
+    "warm_evening",
+    "low_sun",
+    "dark_front",
+    "coloured"
+   ]
+  },
+  {
+   "id": "light_bedroom",
+   "say": "a bedroom with thin white curtains, an unmade bed in light colours, a radiator with washing on it",
+   "lights": [
+    "day_front",
+    "day_side",
+    "even_white",
+    "warm_evening",
+    "low_sun"
+   ]
+  },
+  {
+   "id": "brick_fireplace",
+   "say": "a living room with a painted brick fireplace, picture frames leaning on it, an armchair near her",
+   "lights": [
+    "day_front",
+    "day_side",
+    "even_white",
+    "warm_evening",
+    "low_sun",
+    "dark_front",
+    "coloured"
+   ]
+  },
+  {
+   "id": "laundry",
+   "say": "a laundry corner with a washing machine and a shelf of folded towels, a back door further back",
+   "lights": [
+    "day_front",
+    "day_side",
+    "even_white"
+   ]
+  },
+  {
+   "id": "desk_corner",
+   "say": "a corner with a desk, folders on a shelf and a screen that is off, a window at one side",
+   "lights": [
+    "day_front",
+    "day_side",
+    "even_white",
+    "warm_evening",
+    "low_sun"
+   ]
+  },
+  {
+   "id": "dressing_table",
+   "say": "a dressing table full of her things near her, a wardrobe with one door open",
+   "lights": [
+    "lit_behind",
+    "warm_evening",
+    "even_white",
+    "day_side"
+   ]
+  },
+  {
+   "id": "hallway",
+   "say": "a hallway with coats, shoes and a bicycle, the front door with glass further back",
+   "lights": [
+    "day_front",
+    "day_side",
+    "even_white",
+    "warm_evening"
+   ]
+  },
+  {
+   "id": "car",
+   "say": "the driver's seat of a parked car, belt off, head rest and rear window behind her",
+   "lights": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "balcony",
+   "say": "a small balcony with a washing line and a chair, other houses further back",
+   "lights": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "garden_step",
+   "say": "the step at the back door, a brick wall and pots with plants",
+   "lights": [
+    "outdoor"
+   ]
+  },
+  {
+   "id": "hotel",
+   "say": "an ordinary hotel room, a made bed with one corner open, a lamp on the wall, a suitcase",
+   "lights": [
+    "even_white",
+    "warm_evening",
+    "day_side"
+   ]
+  }
+ ],
+ "views": [
+  {
+   "id": "below_eyes",
+   "say": "from a little below her eyes, chest up, the ceiling corner behind her",
+   "weight": 3
+  },
+  {
+   "id": "low_close",
+   "say": "from low down and very close, a hand in front is bigger than her face",
+   "weight": 2
+  },
+  {
+   "id": "one_side",
+   "say": "from one side, near, one cheek and the ear more than the other",
+   "weight": 3
+  },
+  {
+   "id": "leans_in",
+   "say": "one shoulder points to us, her head leans into the picture, her face near the lens",
+   "weight": 2
+  },
+  {
+   "id": "further_back",
+   "say": "from further back, down to the waist, both elbows in the picture",
+   "weight": 3
+  },
+  {
+   "id": "chin_height",
+   "say": "from the height of her chin, straight on, the light runs over one cheek",
+   "weight": 3
+  },
+  {
+   "id": "from_above",
+   "say": "from a little above, she looks up, the floor and furniture behind her",
+   "weight": 2
+  },
+  {
+   "id": "slanted",
+   "say": "the phone is held a bit slanted, her head near one upper corner",
+   "weight": 2
+  }
+ ]
+}

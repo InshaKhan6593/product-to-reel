@@ -4,6 +4,7 @@
 
 It measures what the owner called "polished and shiny": not pores and not shine, both are the same in real ones. It is above all a face that is too bright, skin without any red in it, the same colour everywhere, and burnt-out whites. Eyes, smile and brows are there because they are easy to see, they tell less.
 Only for women with light skin, the numbers of others are not measured. It cannot see a catalogue room, so look at the room yourself."""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import sys
 for m in ("tensorflow", "jax"): sys.modules.setdefault(m, None)          # not needed, they load for 30 s
 import cv2, mediapipe as mp, numpy as np

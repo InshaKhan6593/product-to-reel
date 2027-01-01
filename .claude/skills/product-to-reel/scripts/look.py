@@ -2,8 +2,8 @@
 
   THE FORM THE OWNER APPROVED ON 26 DECEMBER 2026 ("yes she looks", "yes, like this"):
   python look.py write --who "white English woman of 38" --does "She strokes along her own forearm and looks down at it, lids half lowered, lips shut" \
-        --hair "A dark green towel is wrapped round her wet hair" --wear "a cotton strap top" --light "<the SAY sentence of setting.py suggest>" [--when "in the evening"] [--face "..."] [--n 3]
-        without --face it describes a different face for each of the n women
+        --hair "A dark green towel is wrapped round her wet hair" --wear "a cotton strap top" --light "<the SAY sentence of setting.py suggest>" [--when "in the evening"] --face "..."
+        --face: her face, written for this woman (people.md, "Her face in words"). There is no list to take it from: a list made all women alike
   python look.py check "<the prompt>"                            knows both forms, stops words that went wrong, says what is missing
 
   The older form, a calm woman who looks at us in even light (the parked app still uses it). Room, hair, nails, jewellery that we did not have lately:
@@ -25,24 +25,17 @@ NEED = [(r"^An ordinary phone video", "the first sentence says what the picture 
 NEG = "{light}people in the background, mirror, blotchy skin, red cheeks, deep wrinkles, heavy blush, false lashes, plastic skin, airbrushed, studio photo, showroom, {dark}{pack}phone, text, logo"
 LIGHT = {"evening": "One warm ceiling light falls on her face and on the room in the same way, her skin has the same warm evening colour as the walls.", "day": "No lamp switched on. One soft daylight from a window in front of her falls on her face and on the room in the same way."}
 # ---------- the approved form: her own face, colours that fade, a real light
-FACE = {"shape": ["A short round face with full cheeks and a small round chin", "A heart-shaped face with wide cheekbones and a narrow chin", "A broad square face with soft cheeks", "A soft oval face with a rounded jaw and a small dimple in the chin", "A wide face with flat cheekbones and a short chin", "A narrow face with high cheekbones and a straight jaw", "A round face with a strong jaw and soft skin under the chin"],
-        "nose": ["a short wide nose", "a straight nose with a soft round tip", "a strong slightly bent nose", "a small upturned nose", "a long straight nose", "a broad soft nose tip"],
-        "eyes": ["hooded dark brown eyes", "dark grey-blue eyes", "very dark eyes set wide apart", "brown eyes with heavy lids", "deep-set dark blue eyes", "narrow dark hazel eyes", "large dark brown eyes with tired lids"],          # real ones are darker than ours were
-        "brows": ["her own light brown brows", "straight dark brows", "thin arched brows", "thick straight brows", "pale brows, a bit untidy"],
-        "lips": ["full lips in a quiet pink", "a wide mouth with a fuller lower lip", "small full lips in a dusty pink", "thin upper lip and soft full lower lip", "full lips in a brownish pink"]}
 FADE = "Her forehead and chin are paler, her cheeks and nose a little warmer, the colours fade softly into each other."
-NEG_NEW = "studio photo, showroom, plants, books, picture frames, overexposed, porcelain skin, airbrushed, sharp lashes, forehead lines, raised eyebrows, big smile, wide eyes, light green eyes, looking at the camera, lamp, light bulb, mirror, bottle, jar, tube, phone, text, logo"
+NEG_NEW = "studio photo, showroom, flat plain wall right behind her, overexposed, porcelain skin, airbrushed, sharp lashes, forehead lines, raised eyebrows, big smile, wide eyes, light green eyes, looking at the camera, lamp, light bulb, mirror, bottle, jar, tube, phone, text, logo"
 NEW = r"^A paused frame of an ordinary phone video"
 BAD_NEW = [(r"\b(?:weak|dim|faint)\b[^.]*\blight\b|light is (?:weak|dim|faint)|in the shade\b(?! and clearly)|nothing (?:in the picture )?is bright", "Krea takes it literally, the picture gets almost black. Her face is normally bright, only the room is dark"), (r"(?:light|lamp|bulb) (?:stands|is standing|hangs|sits) (?:right )?(?:in front|before|beside)", "a lamp that is named gets painted. Write that the light comes from the front and that the lamp is not in the picture"),
            (r"\bgolden\b", "the walls get orange. Write 'a quiet yellow brown, not orange'"), (r"clear,? (?:even|healthy)|even skin|one (?:warm )?(?:pinkish )?colour", "one coat of paint. Real cheeks and nose are redder than the forehead"), (r"\bin the same way\b|same light everywhere", "even light is what made our women look AI"), (r"looks? (?:steadily |straight )?(?:into|at) (?:the camera|us|the lens)(?<!not look at the camera)", "she is busy and looks at what she does"),
            (r"\bpores?\b|wrinkl|blemish|\bmatte\b|\bsheen\b|\bglow(?:ing|y)? skin|\bdewy\b", "words about the skin never helped. It is the light and the colour"), (r"\b(beautiful|gorgeous|stunning|flawless|perfect|pretty|influencer)\b", "no beauty words"), (r"skincam_ugc", "word of the old trained model"), (r"\b(?:bottle|jar|tube|dropper)\b", "no pack here, it comes with the Seedream edit or in the video")]
 NEED_NEW = [(r"does not look at the camera", "'she is busy and does not look at the camera'"), (r"(?i)forehead and chin are paler", "the colours of her face: '" + FADE + "'"), (r"(?i)\bface\b[^.]*\b(?:cheek|chin|jaw)", "the shape of her face in words, or Krea paints the same woman again"), (r"(?i)\bnose\b[^.]*\beyes\b|\beyes\b[^.]*\bnose\b", "her nose and the colour of her eyes"), (r"normally bright|clearly visible", "that her face is normally bright"), (r"Front camera", "where the camera is"), (r"No text", "'No text.'")]
-def face(rnd, used):
-    out = [next((w for w in rnd.sample(FACE[k], len(FACE[k])) if w not in used), FACE[k][0]) for k in FACE]; used.update(out); return f"{out[0]}, {out[1]}, {out[2]}, {out[3]}, {out[4]} only a little darker than her skin."
 def write(a):
-    rnd, used, dot = random.Random(a.again * 7 + len(worn())), set(), lambda x: x.strip().rstrip(".") + "."
-    for i in range(1 if a.face else a.n):
-        t = f"A paused frame of an ordinary phone video that a woman films of herself at home {a.when}, she is busy and does not look at the camera. A {a.who.strip()}, well rested, she looks after herself. {dot(a.does)} {dot(a.face) if a.face else face(rnd, used)} {FADE} {dot(a.makeup)} {dot(a.hair)} She wears {dot(a.wear)} {dot(a.light)} Front camera at arm's length, a little below her eyes, {a.frame}. Soft compressed phone video, details a little smeared. No text."
+    dot = lambda x: x.strip().rstrip(".") + "."
+    for i in range(1):
+        t = f"A paused frame of an ordinary phone video that a woman films of herself at home {a.when}, she is busy and does not look at the camera. A {a.who.strip()}, well rested, she looks after herself. {dot(a.does)} {dot(a.face)} {FADE} {dot(a.makeup)} {dot(a.hair)} She wears {dot(a.wear)} {dot(a.light)} Front camera at arm's length, a little below her eyes, {a.frame}. Soft compressed phone video, details a little smeared. No text."
         print(f"{i + 1}.\n{t}\n   NEGATIVE: {NEG_NEW}"); check(argparse.Namespace(prompt=t)); print()
 def check(a):
     if re.search(NEW, a.prompt.strip()):
@@ -74,5 +67,5 @@ def show(a):
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8"); p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); s = p.add_subparsers(dest="do", required=True)
     q = s.add_parser("suggest"); q.add_argument("--time", default="evening", choices=["morning", "day", "evening"]); q.add_argument("--hair", default="brown"); q.add_argument("--who", default="white British woman in her late 20s"); q.add_argument("--wear", default="[clothes from outfit.py]"); q.add_argument("--n", type=int, default=3); q.add_argument("--again", type=int, default=0); q.set_defaults(f=suggest)
-    q = s.add_parser("write"); [q.add_argument(x, required=True) for x in ("--who", "--does", "--hair", "--wear", "--light")]; q.add_argument("--when", default="in the evening"); q.add_argument("--makeup", default="Light everyday make-up that is a few hours old"); q.add_argument("--frame", default="from the chest up"); q.add_argument("--face"); q.add_argument("--n", type=int, default=3); q.add_argument("--again", type=int, default=0); q.set_defaults(f=write)
+    q = s.add_parser("write"); [q.add_argument(x, required=True) for x in ("--who", "--does", "--hair", "--wear", "--light")]; q.add_argument("--when", default="in the evening"); q.add_argument("--makeup", required=True, help="bare, a little or model type: people.md, How made up is she"); q.add_argument("--frame", default="from the chest up"); q.add_argument("--face", required=True); q.set_defaults(f=write)
     q = s.add_parser("check"); q.add_argument("prompt"); q.set_defaults(f=check); q = s.add_parser("log"); q.add_argument("video"); q.add_argument("room"); q.add_argument("hairid"); q.set_defaults(f=log); q = s.add_parser("worn"); q.set_defaults(f=show); a = p.parse_args(); a.f(a)

@@ -39,9 +39,11 @@ The sellers of tools and agencies count these things, so take them as a directio
 
 ## The build of 24 seconds
 
+**Few facts, each time others:** the heart, the two drawn ones, what it is for, the name. Two newcomers had different openings, and then both told the same row: three drops, white like milk, goes clear, moisturiser on top (1 January 2027).
+
 | Seconds | What | Example |
 |---|---|---|
-| 0 to 3 | **the product or the problem,** and we see it | "This is a lash serum with no prostaglandins in it." |
+| 0 to 3 | **the product or the problem,** and we see it. The pack itself may come a little later, within about 4 s (`hooks.md`) | "This is a lash serum with no prostaglandins in it." |
 | 3 to 7 | what it is, in one ordinary sentence | "It's an eye serum with a metal ball on top" |
 | 7 to 17 | she puts it on. **Two or three facts,** each on the hand movement that shows it | cold: the ball touches. One thin line: the brush moves |
 | 17 to 21 | the doubt people have, answered honestly | "It's not a quick fix, the brand says that too" |

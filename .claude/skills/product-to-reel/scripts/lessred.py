@@ -1,5 +1,6 @@
 """Take painted redness out of a picture, for free. Only the colour changes, light, pores and shape stay.
 python scripts/lessred.py in.jpg out.jpg [skin red goal] [lips goal above the skin]"""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).parent))
 import angles as A, cv2, numpy as np, mediapipe as mp
 OVAL = [10, 338, 297, 332, 284, 251, 389, 356, 454, 323, 361, 288, 397, 365, 379, 378, 400, 377, 152, 148, 176, 149, 150, 136, 172, 58, 132, 93, 234, 127, 162, 21, 54, 103, 67, 109]

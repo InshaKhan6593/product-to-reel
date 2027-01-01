@@ -1,6 +1,7 @@
 """Did she say everything? Words of a take with their times, compared with the lines in PROMPT.md. Free, a few seconds.
   python <skill>/scripts/takewords.py campaigns/<job>/<idea> ["Brand and product names, spelled right"]
 Reads take.mp4 and PROMPT.md in that folder, writes words.json for edit_reel.py. MISSING = the model skipped it."""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import difflib, json, os, re, sys
 from pathlib import Path
 d = Path(sys.argv[1]); names = sys.argv[2] if len(sys.argv) > 2 else ""; sys.stdout.reconfigure(encoding="utf-8")
@@ -34,8 +35,6 @@ for i, j, t in fix: W[i]["w"], W[i]["e"] = t, W[j - 1]["e"]; W[i + 1:j] = [None]
 W = [w for w in W if w]
 gaps = [(round(q["s"] - p["e"], 1), p["e"]) for p, q in zip(W, W[1:]) if q["s"] - p["e"] > .8]
 for t, a, b in wrong: print(f"STOP     the name at {t} s: the script says \"{a}\", heard was \"{b}\". The caption would hide it. Listen with a second program and beside an earlier take that says it right. Wrong? End the reel before it, name as text")
-k = next((n + 1 for n in range(len(W) - 2, -1, -1) if W[n]["w"][-1:] in ".?!"), 0); end = W[k:]      # her last sentence. Gwen, 30 Dec 2026: 7 words in 1.4 s, the owner heard "linked" wrong. Good takes: 2.4 to 3.5
-if len(end) > 3 and (v := len(end) / max(.1, end[-1]["e"] - end[0]["s"])) > 4: print(f"HURRIED the last sentence, {v:.1f} words a second from {end[0]['s']} s on: {' '.join(w['w'] for w in end)}. Listen to it. Not clear? End the reel before it, name and link as text")
 for g, t in gaps: print(f"SILENT  {g} s from {t:.1f} s on")
 (d / "words.json").write_text(json.dumps(W, ensure_ascii=False), encoding="utf-8")
 print(f"{len(W)} words heard, {len(want)} in the script. " + ("A line is missing: repair it with text in the edit, or make that part new" if bad else "No line is missing. HEARD can be a mistake of the listening program, so listen there"))

@@ -26,7 +26,7 @@ Link: https://serenityhue.com/products/encapsulated-lash-serum
 | formulated by a biomedical scientist, vegan, cruelty free | page |
 | nearly one in four lash serums sold in the UK contains prostaglandin analogues, look for "-prost" | City St George's, University of London, 11 August 2025 |
 
-**Not in an advert without proof from the brand:** grows lashes, longer in weeks, stronger than others, before and after. Never "others are dangerous". We show bare lashes and say that she starts. Prices only as text.
+**Not in an advert without proof from the brand:** grows lashes, longer in weeks, stronger than others, before and after. Never "others are dangerous". We show her own lashes as they are and never say where they come from. Prices only as text.
 **Ask first:** a photo of the back with all ingredients, before "no prostaglandins" is posted. Contact lenses, extensions, pregnancy: what does the leaflet say?
 
 ## Who buys it
@@ -38,27 +38,41 @@ Link: https://serenityhue.com/products/encapsulated-lash-serum
 5. **Used it wrong,** like mascara.
 
 **Doubts:** what is in it, how long does it take, does it sting, contact lenses, extensions, what happens when I stop.
-**The woman:** short bare lashes, no mascara, the eye very near.
+**The woman:** pretty, with long lashes of her own that she looks after, no mascara, the eye very near. She never says that they come from the serum.
 
 ## What running adverts show (82 to 448 days)
 
 One woman, the brush at her eye again and again · extensions, what was left, then the serum · how to use it right. We take the order: need, product, how it goes on. Not the promises.
 
-## Adverts that exist, do not tell them again
+## Facts to start from
 
-**Read the box:** the box at the lens, what is not in it. **The extensions came off:** a finger beside short lashes, the tube out of the glass with the toothbrush.
+- TAKEN: no prostaglandins, it is printed on the box
+- TAKEN: it goes on the skin at the roots and not on the lashes
+- TAKEN: the lash extensions came off and hardly anything is left
+- one tube lasts about three months
+- one line in the morning and one in the evening, that is all there is to do
+- she bought one before and used it three times. Beside the toothbrush she does not forget it
+- the brand itself writes that it is not a quick fix
+- who needs longer lashes for a wedding next week should buy false ones
+- red clover is in it, the one that grows in the lawn
+- pumpkin seed is in it
+- a biomedical scientist made it, and her first name stands on the tube
+- at fifty her lashes did not only get short, they went pale
+- without her glasses she cannot see the line, with her glasses on she cannot get there
+- the mascara has to come off first, on a full lid it cannot reach the skin
 
-## Free ideas, each with three openings
+### Where they come from
 
-| Idea | Buyer | Product first | Problem first | Hands first | View |
-|---|---|---|---|---|---|
-| **You are doing it wrong** | first lash serum | "This is how you use a lash serum." | "It's not doing anything? Where do you put it?" | paints the air like mascara, stops | tiny brush at the lens |
-| **Next to the toothbrush** | forgets it | "Four seconds, twice a day, that's all of it." | "You bought one, and used it three times." | toothbrush out, serum in | out of the bathroom cabinet |
-| **Where did they go?** | 50 and older | "One thin line, glasses off." | "They were dark once. And then I turned fifty." | glasses go up, she leans in | normal, then very near |
-| **Three months** | impatient | "One tube, three months, one line a day and night." | "Nobody can give you lashes by Friday." | writes the date on the tube | from above, pen and tube |
-
-**A script for "You are doing it wrong"** (woman of 46, hallway mirror, the tiny brush huge at the lens):
-
-> This is how you use a lash serum, because most people do it like mascara. You don't paint the lashes, you draw one thin line on the skin, right at the roots, that's why the brush is this tiny. Wash your face first, then one line, morning and night, you need hardly any. Peptides, red clover, pumpkin seed, and no prostaglandins. One tube lasts about three months. It's the one from Serenity Hue, the link's below.
-
-Ready prompts that fit: `read_box`, `what_is_left`.
+| Fact | Source |
+|---|---|
+| one tube lasts about three months | shop page |
+| one line in the morning and one in the evening, that is all there is to do | shop page |
+| she bought one before and used it three times. Beside the toothbrush she does not forget it | buyers of this kind |
+| the brand itself writes that it is not a quick fix | shop page |
+| who needs longer lashes for a wedding next week should buy false ones | follows from: not a quick fix |
+| red clover is in it, the one that grows in the lawn | shop page |
+| pumpkin seed is in it | shop page |
+| a biomedical scientist made it, and her first name stands on the tube | shop page and label |
+| at fifty her lashes did not only get short, they went pale | buyers of this kind, two forum threads |
+| without her glasses she cannot see the line, with her glasses on she cannot get there | everybody with glasses knows it, no claim about the product |
+| the mascara has to come off first, on a full lid it cannot reach the skin | experts about this kind: clean, dry skin. Ask the brand what its leaflet says |

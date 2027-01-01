@@ -29,7 +29,7 @@ In the applying part real hands are on the skin about three quarters of the time
 
 **An action, a line, a stroke:** an action is one job (putting the dropper away, rubbing one cheek) and gets its own line of about 1 to 3 seconds. A line of rubbing holds several strokes. The times in the examples below start at 0 for the method, move the later ones along when you use them.
 
-**Time:** the fingers come 0.3 to 0.6 s after the drop. One stroke is about 0.7 s: land, short press, up, lift. Five to nine strokes, 4 to 8 s in one piece. Less talk here, about 3 words a second.
+**Time:** the fingers come 0.3 to 0.6 s after the drop. One stroke is about 0.7 s: land, short press, up, lift. Five to nine strokes, 4 to 8 s in one piece. Less talk here, about 3.1 words a second, and she talks on camera while she does it, or the voice is laid over on purpose (`video.md`).
 
 ## Method A: into the palm, then both hands. The best one while she talks
 
@@ -80,6 +80,12 @@ For showing how it runs. Her face is turned to the side, so that the cheek with 
 - 1.2 to 3.6 s: the tip of her ring finger lands on the drop and taps, two soft taps a second, a little further towards her nose with each tap and back again. The skin under her eye gives way a little with every tap, the drop becomes a thin shine. She looks up, blinks once.
 - 3.6 to 4.6 s: two fingers slide once from the inner corner out to her temple and stay there for a moment.
 ```
+
+**A tiny brush at the lash line (lash serum, eyeliner): wrong in 3 of 3 takes,** seen only on 1 January 2027 when they were laid side by side, two with the long prompt and one with a short one. Every time we wrote "one thin line on the skin at the roots of her upper lashes, she looks down, lid half shut". Every time the brush went across the lashes and in front of the eye, as with mascara. More words did not help: the place is one millimetre wide, and with a half open eye the lashes stand right in front of it. So:
+- **Never let her say where it goes while the brush is there** ("on the skin, not on the lashes"). Everybody looks, and the picture contradicts her. She says it before, with the brush on the back of her hand, or after.
+- **The eye is completely shut.** So do about 9 of the 22 real women in our catalogue who do this: lid shut, head still, one line in one go, mostly from the outside in, and several stop talking for that moment. The lashes lie down, the lid is free. The sentence: "She shuts the eye at the right side of the picture completely and keeps it shut, her head quite still, the lashes lie down on her cheek and the bare lid above them is free. The tip of the tiny brush touches this lid at its outer corner, just above the lashes, and goes along it once, in one go, to the middle. A thin clear wet line stays on the lid. The hand goes away first, only then the eye opens." **With our video model not tried yet.** `preflight.py` stops the half open eye.
+- **The best real picture of it: N005 in the catalogue** (1 January 2027). The eye stays shut, the face does not move, the brush lies exactly where the lashes come out and goes along there in short slow strokes. It leaves, only then the eye opens.
+- Look at the brush large, picture by picture, before anybody sees the film. In two of the three we had written "yes" into `hands.md`.
 
 ## Method D: cream, dots or a stripe
 

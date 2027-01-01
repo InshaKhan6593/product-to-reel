@@ -4,7 +4,7 @@
 
 The owner, 25 December 2026: **"I want purely talking reels that feel unedited and look natural."** It was the second time. The first: "real reels feel more natural, not that hard cuts style". For how the take feels, this page wins. How the product goes on is decided by `applying.md`, what a kind of product needs by `kinds.md`.
 
-**When this page counts:** for prompts written new, and for how the take should feel. **A ready prompt from the library has 2 to 5 cuts and some near views, and keeps them** (made on 27 December 2026 from reels the owner picked: "insane", "Loving it"). **An advert follows `selling.md`** for what she says and when the product comes, also where this page says it more slowly.
+**When this page counts:** for prompts written new, and for how the take should feel. **The approved videos have 2 to 5 cuts and some near views, each with a reason** (made on 27 December 2026 from reels the owner picked: "insane", "Loving it"). **An advert follows `selling.md`** for what she says and when the product comes, also where this page says it more slowly.
 
 **In one sentence:** she put her phone somewhere, pressed record, talked while she did her skin, and posted it.
 
@@ -27,10 +27,10 @@ So ours were cut twice as much and she sat too still. **Natural is not less move
 ## The rules
 
 1. **One spot, one phone, one view.** The same framing from the first to the last second.
-2. **No cut or one cut. Two at most.** One piece lasts 8 to 10 s. A cut only leaves out something dull (closing the bottle, putting it away). After it she sits in the same place, a little differently, and goes on in the middle of the sentence.
+2. **Few cuts, each with a reason.** Our approved adverts have 2 to 5 in 24 s, a post for an account none to two. One piece may last 8 to 10 s. A cut only leaves out something dull (closing the bottle, putting it away). After it she sits in the same place, a little differently, and goes on in the middle of the sentence.
 3. **Nothing of the edit is in the prompt.** No text, no captions, no zoom, no music, no inserted close-up of a hand, a drop or a pack. Title, captions and zooms come later from `edit_reel.py`, where they are free and can be changed.
 4. **We come close because she comes close.** She leans in to show her cheek and sits back. She brings the bottle to us for a second. That is all the camera variety there is, and it is enough: about two such moments in 18 s, when she has a reason to come close.
-5. **She talks from the first frame to the last** and the product goes on her skin while she talks. She does not stop talking to show something. Exceptions: body products (her voice is laid over, `video.md`) and lips (she is quiet for the strokes, `kinds.md`).
+5. **She talks from the first frame to the last** and the product goes on her skin while she talks. She does not stop talking to show something. Exceptions: a voice that is laid over on purpose, always for body products (`video.md`), and lips (she is quiet for the strokes, `kinds.md`).
 6. **The hands do small unplanned things** between the big ones: a strand of hair behind the ear, a clip, wiping a finger on the sleeve, a wave that is half out of the picture. A new thing every 1 to 2 s.
 7. **Something is not perfect.** The bottle is tilted, a finger is in front of a small word for a moment, the top of her hair is cut off, she looks past us, she stops for half a second to look for a word.
 8. **The talk has no design.** No list of selling points, no slogan, no punchline after every line. (Counting while she does it is something else: `recipes.md`, S9.) Sentences run on with so, and, because. She starts in the middle of something and just stops. **A joke is one way to talk, not the only one:** 4 of our 97 real reels end with a joke, 4 of our own first nine did. Another reader graded ten of our scripts and saw the same dry woman in all of them (`variations.md`, "Who talks").
@@ -82,9 +82,9 @@ Measured on 31 real reels, first 30 seconds: **4 kinds of product facts** and **
 
 ## Writing it for the model
 
-**First line:** "One real phone video, 25 seconds, as if she pressed record once. One spot, one phone that stands still, the same framing all the time. No zoom, no camera moves, no close-ups cut in. Only one small jump cut at 9.4 seconds: after it the place, the distance and the light are exactly the same, she is simply already doing the next thing."
+**First line:** "One real phone video, 25 seconds, as if she pressed record once. One spot, one phone that stands still, the same framing all the time. No zoom, no camera moves, no close-ups cut in. One small jump cut at 9.4 seconds: after it the place, the distance and the light are exactly the same, she is simply already doing the next thing."
 
-**Shots:** one shot for each piece, so one or two, at most three. Each has a line with a time every 1.5 to 2.5 s that says what each hand does. This is what keeps a long piece alive. We had a video in which one hand pose stayed for 8 s because the lines were missing.
+**Shots:** one shot for each piece. A post for an account has one or two, an advert two to five. Each has a line with a time every 1.5 to 2.5 s that says what each hand does. This is what keeps a long piece alive. We had a video in which one hand pose stayed for 8 s because the lines were missing.
 
 **Her movement, in words:** "She never sits still: her head nods and tilts with the words, her shoulders turn, twice she comes nearer and sits back." With times, inside the lines.
 
@@ -96,4 +96,4 @@ Measured on 31 real reels, first 30 seconds: **4 kinds of product facts** and **
 
 ## Before the edit starts
 
-Watch the take without thinking of the product and ask: **would I believe that she filmed this alone?** Whatever says no goes into `lessons.md`.
+Watch the take without thinking of the product and ask: **would I believe that she filmed this alone?** Whatever says no goes into `campaigns/lessons.md`.

@@ -1,5 +1,7 @@
 # What she wears
 
+**Where real creators are creative** (59 settings and 50 adverts read again, 1 January 2027): not in the whole outfit, in **one small thing.** Hair clips with cherries, a blouse with little roses, blue drawings on a pyjama, a hat with ears, a cloth tied over the curls. So: one special piece that says something about her, everything else plain. Invent it for this woman: what did she make, inherit, find, or buy although she did not need it?
+
 The owner saw it at once: "the same repeated outfit every time". It was true. Six of our last ten women wore a plain tank top, two the same white robe, none had a pattern. An outfit is half of the first impression, and the same one twice says "made by a machine".
 
 ## What real creators wear

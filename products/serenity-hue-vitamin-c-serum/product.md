@@ -32,17 +32,33 @@ Link: https://serenityhue.com/products/serenity-hue-lab-twist%E2%84%A2-20-thd-vi
 Not studied as deeply as the other three: read new reviews first. Known doubts for this kind: is it sticky, when does it go on, before or after the cream, does an oil make the skin greasy, does it sting.
 **The woman:** bare cheeks that look a little dull in side light, so that one sees the drop and the shine. The age of the buyer.
 
-## Adverts that exist, do not tell them again
+## Facts to start from
 
-She holds the bottle and is fussy · clear oil runs over her hand, "salad oil" · a drop hangs from her jaw, "why is it running away" · she told her mum the wrong order · her husband's beard smells of grapefruit · she reads the bottle in the morning
+- TAKEN: it is an oil, there is no water on the list
+- TAKEN: the long word on the label, astaxanthin, is what makes flamingos pink
+- TAKEN: there is grapefruit peel oil in it
+- the whole list has twelve things on it, one can count them on the fingers and two more
+- the vitamin C in it has a name nobody can say, tetrahexyldecyl ascorbate, so the label only says THD
+- serum, cream, sun cream: every morning she stands there and does not know what goes first. This one goes under the sun cream
+- her last vitamin C serum stuck to her skin under the sun cream
+- her last vitamin C serum went brown in the bathroom cabinet before it was empty
+- an oil leaves a shine, so she puts it on first and gets dressed in the meantime
+- she has oily skin and does not dare to put an oil on it in the morning
+- the page says not on the same night as retinol, so this one gets the morning
+- the oil of meadowfoam seeds is in it, a small white wild flower
+- who cannot stand any shine on the face in the morning should leave it on the shelf
 
-## Free ideas
+### Where they come from
 
-| Idea | First picture | One sentence |
-|---|---|---|
-| Three drops, that's all | three drops in her palm, near the lens | "people use half the bottle, it's three drops" |
-| Read the first word | her finger under the ingredient list | "the first word on the list tells you what you're paying for" |
-| Oily skin and an oil | one cheek done, one not, turned to the window | "I've got oily skin and I'm putting an oil on it, let me explain" |
-| While the kettle is on | kitchen, dropper already at her cheek | "this has to be done before the kettle is" |
-
-Ready prompts that fit: `says_sorry`, `morning_drops`, `one_cheek`.
+| Fact | Source |
+|---|---|
+| the whole list has twelve things on it, one can count them on the fingers and two more | shop page, full list, read 1 January 2027 |
+| the vitamin C in it has a name nobody can say, tetrahexyldecyl ascorbate, so the label only says THD | shop page and label |
+| serum, cream, sun cream: every morning she stands there and does not know what goes first. This one goes under the sun cream | buyers of this kind, and shop page |
+| her last vitamin C serum stuck to her skin under the sun cream | buyers of other serums. Only about the old one, we do not promise anything for ours |
+| her last vitamin C serum went brown in the bathroom cabinet before it was empty | common with serums on water, several skincare pages. Only about the old one: ask the brand for its own test before ours is compared |
+| an oil leaves a shine, so she puts it on first and gets dressed in the meantime | it is an oil, shop page. The habit is our own idea |
+| she has oily skin and does not dare to put an oil on it in the morning | doubt of buyers of this kind |
+| the page says not on the same night as retinol, so this one gets the morning | shop page: skip retinol on vitamin C nights, ideal for the morning |
+| the oil of meadowfoam seeds is in it, a small white wild flower | shop page, full list: Limnanthes alba seed oil |
+| who cannot stand any shine on the face in the morning should leave it on the shelf | it is an oil, shop page. Said honestly |

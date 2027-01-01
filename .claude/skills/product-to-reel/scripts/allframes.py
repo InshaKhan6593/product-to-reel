@@ -1,6 +1,7 @@
 """Every single frame of a part of a video, with its time, in a few boards. For reading steps right (owner, 25 Dec 2026).
 python scripts/allframes.py video start end out_prefix [columns=16] [rows=6]
 Only frames that are exactly the same as the one before are left out."""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import sys, subprocess, cv2, numpy as np
 p, a, b, out = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), sys.argv[4]
 c = int(sys.argv[5]) if len(sys.argv) > 5 else 16; r = int(sys.argv[6]) if len(sys.argv) > 6 else 6

@@ -1,5 +1,6 @@
 """Reads a video prompt BEFORE we pay and stops the mistakes we already made. Free.   python preflight.py <PROMPT.md> ...
 STOP = we paid for this mistake once, fix it first.  LOOK = check it by eye."""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import re, sys
 from pathlib import Path
 
@@ -7,8 +8,7 @@ from pathlib import Path
 STEPS = [(r"pulls [^.]*\bring\b", 1.5, "ring off"), (r"take the [^.]*hoop out|earring out", 1.5, "earring off"), (r"clip shut|open the [^.]*clip", 1.5, "claw clip"), (r"pushes [^.]*towards the lens", 1.5, "show a pack"),
     (r"dip into|out of the jar", 1.4, "take some out of a jar"), (r"the same wide patch across the other cheek", 2.7, "clay on both cheeks"), (r"drag a wide thick patch|along her jaw", 1.6, "one patch of clay"), (r"whole forehead", 1.7, "forehead"),
     (r"wipes? [^.]*\bcloth\b", 2.1, "wipe with a cloth"), (r"drops? fall", 2.1, "serum drops"), (r"tube dents", 2.0, "cream out of a tube"), (r"rub her whole face", 2.5, "rub the whole face"), (r"press [^.]*both cheeks", 1.9, "press both cheeks"),
-    (r"spatula[^.]*other cheek", 3.4, "balm on both cheeks with a spatula"), (r"pulls them apart", 3.3, "pull sticky palms apart"), (r"peels?\b", 2.7, "peel a patch"), (r"along her bottom lip", 1.5, "lip balm"),
-    (r"(?:twists?|screws?|takes?|pulls?) (?:the|its) cap off", .9, "cap off"), (r"turns? (?:its|the) foot", 2.0, "twist the stick up"), (r"broad strokes? beside each other", 2.7, "forehead with a stick")]      # Gwen, 30 Dec 2026
+    (r"spatula[^.]*other cheek", 3.4, "balm on both cheeks with a spatula"), (r"pulls them apart", 3.3, "pull sticky palms apart"), (r"peels?\b", 2.7, "peel a patch"), (r"along her bottom lip", 1.5, "lip balm")]
 def steps(text):
     found = [(s, n) for pat, s, n in STEPS if re.search(pat, text, re.I)]
     if any(n == "clay on both cheeks" for _, n in found): found = [f for f in found if f[1] != "one patch of clay"]
@@ -34,12 +34,8 @@ def dry_cheeks(lines):
 def check(path):
     raw = Path(path).read_text(encoding="utf-8"); m = re.search(r"```text\n(.*?)```", raw, re.S); t = m[1] if m else raw; out = []
     stop = lambda w, why: out.append(("STOP", w, why)); look = lambda w, why: out.append(("LOOK", w, why))
-    said = re.findall(r'"([^"]+)"', t); body = re.sub(r'"[^"]*"', '""', t); low = body.lower(); total = re.search(r"(\d+) seconds", t)
+    said = re.findall(r'"([^"]+)"', t); body = re.sub(r'"[^"]*"', '""', t); low = re.sub(r"\b(?:not|no|without)(?: an?)? pump\w*|pump-free", "", body.lower()); total = re.search(r"(\d+) seconds", t)
     shots = [(float(a), float(b), x) for a, b, x in re.findall(r"(?:SHOT \d+|THE SHOT) \| ([\d.]+)-([\d.]+)s?[^\n]*\n(.*?)(?=\n(?:SHOT \d|THE SHOT|HOW SHE MOVES)|\Z)", t, re.S)]
-    end = shots[-1][1] if shots else 0; extra = re.search(r"\n- ([\d.]+) to ([\d.]+) s: [^\n]*nothing new happens[^\n]*", shots[-1][2], re.I) if shots else None      # one spare second (owner, 30 Dec 2026): 24 s of words and hands are made with 25 s
-    if extra and float(extra[2]) - float(extra[1]) > .95 and abs(float(extra[2]) - end) < .06: a, _, x = shots[-1]; shots[-1] = (a, float(extra[1]), x.replace(extra[0], ""))       # everything below counts without it
-    elif shots: stop("no spare second at the end", "Eleni and Gwen: her hands were 0.7 and 2 s late, the video still ended on time, and the last sentence was swallowed. One second more, last line: '- 24.0 to 25.0 s: her last word is over. Nothing new happens, she stays as she is and looks at us calmly, lips together.'")
-    if extra and re.search(r'until the (?:very )?last frame[^\n]*"|talking all the time from the first frame to the last', t): stop("she talks to the last frame, but the last second is spare", "two orders give half of each. Write the second in which her last word is over")
     words = lambda s: len(re.findall(r"[A-Za-z']+", s)); quiet = "no talking" in low; edited = bool(re.search(r"^Edited on purpose: *yes", raw, re.M | re.I))
     over = bool(re.search(r"^Voice: *laid over", raw, re.M | re.I))          # body products: her lips stay shut, her own voice lies over the picture, both from the same take (owner, 26 Dec 2026, video.md)
     hush = re.search(r"^Quiet after: *([\d.]+)", raw, re.M); hush = float(hush[1]) if hush else None      # she says one sentence, then only her hands (R113, 27 Dec 2026)
@@ -55,14 +51,16 @@ def check(path):
             if not re.search(r"\b(hands?|palms?|fingers?|fingertips?|thumb)\b", x): look(f"shot {n} does not say where her hands are", "the model forgets everything after a cut")
             if "no face in the picture" not in low and not re.search(r"\b(hair|clip)\b", x, re.I): look(f"shot {n} does not say how her hair is", "hair goes up and down in this routine")
             continue
-        q = [s for s in re.findall(r'(?:says?|talking|keeps talking)[^"\n]*"([^"]+)"', x)]; w = sum(map(words, q)); d = b - a
+        q = [s for s in re.findall(r'(?:says?|talking|keeps talking)[^"\n]*"([^"]+)"', x)]; w = sum(map(words, q)); d = b - a - ("Nothing new happens" in x)          # the spare second at the end is no empty time
         if not q and re.search(r"no words yet", x, re.I): stop(f"shot {n} has no words and is not about the product", "Reel A: the owner did not like the silent door scene. She talks from the first frame"); continue
         if not q: stop(f"shot {n} has no spoken line", "Beth: lips stayed shut when only the hands were described"); continue
-        if d > w / 3.5 + (1.9 if len(shots) == 1 or d > 7 else 1.4): stop(f"shot {n}: {w} words in {d:.1f} s, too empty", f"Jess: 2.5 s with nothing to say. Give it about {w / 3.5 + 1:.1f} s")
+        name = bool(brand) and any(re.search(rf"\b{re.escape(brand[0])}\b", s.lower()) for s in q)          # the name is said slowly, so its shot may be emptier
+        if d > w / 3.5 + (1.9 if len(shots) == 1 or d > 7 else 1.4) + (.9 if name else 0): stop(f"shot {n}: {w} words in {d:.1f} s, too empty", f"Jess: 2.5 s with nothing to say. Give it about {w / 3.5 + 1:.1f} s")
         if d < w / (3.75 if d >= 7 else 4.1): stop(f"shot {n}: {w} words in {d:.1f} s, too full", "Dana: rushed voice. Morag, 26 Dec 2026: 94 words in 24 s, the model mixed up a sentence. Our good takes have 3.1 to 3.7 words a second")
         if brand and any(re.search(rf"\b{re.escape(brand[0])}\b", s.lower()) for s in q):
-            if d < 4 and (d < 2.8 or w / d > 2.6): stop(f"shot {n} says the brand name: {w} words in {d:.1f} s, too little time for it", "Eleni: 7 words in 1.8 s, it came out as 'a wrong name'. Seven takes that say it right have 2.4 to 3.5 words a second around it. Give this shot 3 s or more and 7 words at most")
+            if d < 4 and (d < 2.8 or w / d > 3.3): stop(f"shot {n} says the brand name: {w} words in {d:.1f} s, too little time for it", "Eleni: 7 words in 1.8 s, it came out as 'a wrong name'. Seven takes that say it right have 2.4 to 3.5 words a second around it. Give this shot 3 s or more and 7 words at most")
             elif w / d > 3.4: look(f"shot {n} says the brand name in {w / d:.1f} words a second", "a name that nobody knows breaks first when she hurries, see instructing.md")
+            if re.search(r"^Written new", raw, re.M) and (w / d < 2.5 or re.search(r"every syllable|takes her time|\bslowly\b", x, re.I)): stop(f"shot {n} says the brand name: {w} words in {d:.1f} s, too slow", "Jada, owner, 1 January 2027: 'the way she spoke [brand] looked too slow, why?' 7 words in 3.8 s and 'every syllable', she said 2.2 words a second and the rest 3.4. Takes with a right name: 2.4 to 3.5. Plan 2.7 to 3.2 and write 'in her ordinary pace'")
             if before > 3.65: look(f"the shot before the brand name is full, {before:.1f} words a second", "Eleni: brushing took longer than planned, she hurried and the name paid for it")
         before = w / d
         if not re.search(r"\b(hands?|palms?|fingers?|fingertips?)\b", x): look(f"shot {n} does not say where her hands are", "the model forgets everything after a cut")
@@ -74,12 +72,12 @@ def check(path):
         if re.search(r"towards the lens|nearly fills the picture", x) and re.search(r"\b(jar|tube|bottle|pack)\b", x):
             if not re.search(r"upright|straight at its side|the front of the|label", x): look(f"shot {n}: product close-up does not say which side we see", "Reel A: the lid was turned to us. Write: upright, at the height of the lens, we look straight at its side")
             if re.search(r"behind it [^.]*face|behind the (jar|tube|bottle)", x, re.I): look(f"shot {n}: her face behind the product", "Reel A: half a head in the picture. Only wall and clothes behind it")
-    if shots and re.search(r"\b(jar|tube|bottle|pump|packs?|sheet)\b", re.sub(r"\bno (product|bottle|jar|tube|pack)s?\b", "", shots[0][2]), re.I): look("the product is in her hands on the first frame", "Owner, 25 Dec: only 19 of 63 real talking reels start like that, stories 1 of 12. Fine only if the real reel does it, and not in every video")
+    if shots and re.search(r"\b(jar|tube|bottle|pump|packs?|sheet)\b", re.sub(r"\bno (product|bottle|jar|tube|pack)s?\b", "", (re.search(r"- [\d.]+ to [\d.]+ s: ([^\n]+)", shots[0][2]) or [0, shots[0][2]])[1]), re.I): look("the product is in her hands on the first frame", "Owner, 25 Dec: only 19 of 63 real talking reels start like that, stories 1 of 12. Fine only if the real reel does it, and not in every video")
     if re.search(r"\bred(der|ness)?\b[^.\n]{0,20}\b(nose|cheeks?|skin)|\bredness\b|blotchy", low): look("redness of her skin is written in the video prompt", "Holly: nose redder than all 31 real creators. The picture shows it already, leave it out")
     if len(re.findall(r"(eyes (are |go )?wide|wide eyes|big eyes)", low)) > 1: look("wide eyes more than once", "Holly: looked like a doll")
     first = " ".join(said_ for _, _, x in shots[:2] for said_ in re.findall(r'(?:says?|talking|keeps talking)[^"\n]*"([^"]+)"', x)); first = " ".join(first.split()[:14]).lower()
     if shots and not quiet and not re.search(r"skin|face|cream|serum|vitamin|clean|wash|balm|lotion|oil|patch|mask|lip|pore|spf|sun|routine|glow|product|bottle|jar|tube|dry|spot|make-?up|moistur", first): look("the first 14 words are not about skin or a product", "Niamh, owner: no one would stop. 15 of 15 talking pins do it in 3 s")
-    if shots and not quiet and re.search(r"corners of her mouth|shoulder goes up|shrug|smil|grin|eyes go away|makes? a face|pose", " ".join([l for l in shots[-1][2].splitlines() if l.strip().startswith("- ")][-1:]), re.I): look("the last step is a face or a pose", "Claire, owner: the end looks weird. Real talking reels stop about 0.4 s after the last word. Let her talk to the last frame, hands still busy")
+    if shots and not quiet and re.search(r"corners of her mouth|shoulder goes up|shrug|smil|grin|eyes go away|makes? a face|pose", " ".join([l for l in shots[-1][2].splitlines() if l.strip().startswith("- ")][-1:]), re.I): look("the last step is a face or a pose", "Claire, owner: the end looks weird. Her last word, then one quiet second, as she is, lips together (fill adds it)")
     act = " ".join(x for _, _, x in shots).lower()
     if "flip" in low and re.search(r"(hands?|fingers?|she) (turns?|twists?|rotates?|screws?) (it|the (tube|cap))\b", act): stop("a hand turns the tube or the cap, but it is a flip cap", "Rosie, owner: she rotated the cap. Write: fingers around the middle of the tube, nothing is twisted")
     if "flip" in low and re.search(r"\b(flips|opens)\b[^.]{0,30}\b(cap|lid)\b", act): look("she opens the flip cap in the picture", "Rosie: the cap came off. Pin 16 opens it below the picture, after the cut it is open. Real lids are joined by a hinge")
@@ -137,10 +135,22 @@ def check(path):
         if not re.search(r"from above|lifts? [^.]*\blid\b|dropper|spatula|pump", low): look("no hand comes from above to open or use the product", "14 of 28 real reels: one hand holds, the other opens")
         if not re.search(r"open palm|flat palm|flat hand|into (?:the|her) palm|scoop|spatula|dents?|drops? fall|falls and|wet line|two fingers|lump|string|smear", low): look("no texture moment", "15 of 29 real reels show it going into the open hand")
     # an open pack needs a job. Owner, 26 Dec: she screwed at a bottle that was already open, the dropper was in her other hand
-    lines = [(float(a), float(b), y) for _, _, x in shots for a, b, y in re.findall(r"- ([\d.]+) to ([\d.]+) s: ([^\n]+)", x)]; USE = r"drops? (?:land|fall|hang|sit)|squeez|onto her (?:cheek|skin|palm|hand)|dips? into|scoops?|upside down|taps? the (?:jelly|cream|gel)|draws? [^.]*\b(?:line|zigzag)|out of the open|\bball\b[^.]*\b(?:rolls?|lies on)\b|turns? (?:its|the) foot\b|\bend (?:lies|lands|glides) on\b"; OPEN = r"\bdropper\b|\bopen (?:bottle|jar|tube|pack)|(?:bottle|jar) is (?:already )?open|\bwithout (?:its |the )?(?:cap|lid)"
+    lines = [(float(a), float(b), y) for _, _, x in shots for a, b, y in re.findall(r"- ([\d.]+) to ([\d.]+) s: ([^\n]+)", x)]; USE = r"drops? (?:land|fall|hang|sit)|squeez|onto her (?:cheek|skin|palm|hand)|dips? into|scoops?|upside down|taps? the (?:jelly|cream|gel)|draws? [^.]*\b(?:line|zigzag)|out of the open|\bball\b[^.]*\b(?:rolls?|lies on)\b"; OPEN = r"\bdropper\b|\bopen (?:bottle|jar|tube|pack)|(?:bottle|jar) is (?:already )?open|\bwithout (?:its |the )?(?:cap|lid)"
     for a, b, y in lines:
         for part in re.split(r"[.;]", y):
             if re.search(r"\b(?:hands?|palms?|fingers?)\b[^,]*\b(?:flies|comes|goes|reach(?:es)?|moves?|shoots?)\b[^,]*\b(?:forward|towards us|to(?:wards)? the lens|at the lens)\b", part, re.I) and not re.search(r"\b(?:tubes?|bottles?|jars?|packs?|dropper|box|cap|brush|roller|stick|patch|drops?|cream|serum|holds?)\b|\{", part, re.I): stop(f"{a:g} s: an empty hand comes to the lens", "Donna, owner, 27 Dec 2026: why was she doing that? A hand moves for the product or for the word she says, acting.md")
+    # the pack was not there, and after a cut a hand simply holds it. Right in the brow video, where the hand had left the picture first. Wrong with Jada: both empty hands were still there, no cut was made, the bottle jumped into one (owner, 1 January 2027)
+    first = next(((a, y) for a, _, y in lines if re.search(r"\b(?:bottle|jar|tube|tin|box|pack|dropper)\b", y, re.I)), None)
+    if first and first[0] > .3 and re.search(r"(?:bottle|jar|tube|tin|box|pack|dropper)[^.;]{0,20}not in the picture until", raw, re.I) and re.search(r"after the cut[^.]*\bhold", first[1], re.I) and not re.search(r"comes? (?:straight )?(?:back )?(?:up|in)\b|brings?\b|from below|from outside", first[1], re.I) and not any(re.search(r"out of the picture", y, re.I) for a, _, y in lines if a < first[0]): stop(f"{first[0]:g} s: the pack is in her hand after the cut, but this hand never left the picture before it", "Jada, 1 January 2027: the bottle jumped into an empty hand. First a line of its own: 'this hand goes down out of the picture'. Or the pack is in the first picture already, or a hand brings it in (instructing.md, 'How the product comes in')")
+    # a tiny tip at the lash line: 3 of 3 takes went across the lashes, one onto the eye (1 January 2027). Real women shut the eye
+    TIP = lambda y: re.search(r"\b(?:brush|tip|wand|applicator|pen)\b", y, re.I) and re.search(r"lash line|roots? of[^.]*lashes|\blids?\b|eyelid", y, re.I) and re.search(r"\bdraws?\b|\bline\b|touches|goes along", y, re.I)
+    for a, b, y in lines:
+        if TIP(y) and not re.search(r"\bshuts? (?:this|the|her|one)[^.]*\beye|\beyes?\b[^.]*\b(?:completely|stays?|are|is) shut|\blids?\b[^.]*\bstays? shut", y, re.I): stop(f"{a:g} s: a tiny tip at her lashes, and the eye is not shut", "Martha, 1 January 2027: the brush went through the lashes and onto her eye. Eye completely shut, lid free, one stroke from the outside in, hand away, then the eye opens: applying.md, 'A tiny brush at the lash line'")
+    for n, (a, b, x) in enumerate(shots, 1):
+        if (no := re.search(r"\b(?:not|never) (?:on|in|at|near|over) (?:the |your |my )?\w+", " ".join(re.findall(r'"([^"]+)"', x)), re.I)):
+            at = [y for _, _, y in re.findall(r"- ([\d.]+) to ([\d.]+) s: ([^\n]+)", x)]
+            if any(TIP(y) for y in at): stop(f"shot {n}: she says '{no[0]}' while the tip is right there", "Martha: everybody looks, and the picture shows the opposite. She says it before or after, with the product on the back of her hand")
+            elif any(re.search(r"strok|\brubs?\b|spread|\bdraws?\b|dabs?\b", y, re.I) for y in at): look(f"shot {n}: she says '{no[0]}' while her hand works", "does the picture show exactly that? If the place is small, say it before or after")
     for a, y, side in dry_cheeks(lines): stop(f"{a:g} s: a hand rubs the cheek at the {side} side, but nothing was put on it", "Bex, owner, 27 Dec 2026: drops on one cheek, and the hand started on the other one. Every place that is rubbed gets its own drop first, applying.md rule 6")
     out_at = next((a for a, _, y in lines if re.search(OPEN, y, re.I) and not re.search(r"are gone|is gone|no dropper", y, re.I)), None); use_at = next((a for a, _, y in lines if re.search(USE, y, re.I)), None)
     if out_at is not None and (use_at is None or use_at - out_at > 1.6): stop(f"the pack is open from {out_at:g} s on, but used " + (f"only at {use_at:g} s" if use_at is not None else "never"), "Fussy: with nothing to do her hands screwed at the open bottle. Real women: shut while she talks, open only for the drop. Shut before a cut, dropper already at her cheek after it")
@@ -190,15 +200,14 @@ def check(path):
     if total and len(shots) > max(4, int(total[1]) / 2.05): stop(f"{len(shots)} shots in {total[1]} s", "Nell: 18 in 30 s was too many. At most 14 or 15 in 30 s")
     for (a, b, _), (c, d, _) in zip(shots, shots[1:]):
         if abs(b - c) > .05: stop(f"gap between shots at {b} and {c}", "times must join")
-    if shots and total and abs(end - float(total[1])) > .05: stop(f"shots end at {end}, video is {total[1]} s", "times must match")
+    if shots and total and abs(shots[-1][1] - float(total[1])) > .05: stop(f"shots end at {shots[-1][1]}, video is {total[1]} s", "times must match")
     # lines that cost us money
     for pat, w, why in [
         (r"only her [^.\n]*\bmoves?\b", '"only her ... moves"', "Holly: lips stayed shut for 9.5 s"), (r"sways? closer", '"sways closer and further"', "Jess slid towards the camera"),
         (r"words run into each other|\bquick, words", '"quick, words run into each other"', "Dana and Katrin: rushed, even voice"), (r"(over|onto|on) that cheek|one cheek only", '"that cheek"', "Jess: sunscreen on one side only"),
         (r"skin (is )?(a little |slightly )?(pink|red)\b", "pink or red skin after a product", "Katrin: eye looked sore"), (r"\b(the|a|her) phone (is|stands|leans|sits)\b", "a phone standing somewhere", "the model draws a phone"),
-        (r"\b(pea|bead|dots?)\b", "dot, pea or bead", "Ellie: cream became perfect balls"), (r"\b(glowing|flawless|perfect|beautiful|gorgeous|dewy)\b", "a beauty word", "Imogen: the AI face"), (r"half of her (face|forehead|chin)", "half of her face finished, half bare", "nobody does that with a cream: both sides first, then the rest. With a mask or colour it is real, half first and then the other half (R140, R192): then one shot has to be called 'the other half'"), (r"copy the audio", '"copy the audio"', "Kayla and Beth: chunky voice"),
+        (r"\b(pea|bead|dots?)\b", "dot, pea or bead", "Ellie: cream became perfect balls"), (r"\b(glowing|flawless|perfect|beautiful|gorgeous|dewy)\b", "a beauty word", "Imogen: the AI face"), (r"half of her (face|forehead|chin)", "half of her face finished, half bare", "nobody does that: both sides first, then the rest"), (r"copy the audio", '"copy the audio"', "Kayla and Beth: chunky voice"),
         (r"\bappears?\b", '"appears"', "it pops out of nowhere")]:
-        if w.startswith("half of her face") and re.search(r"^shot \d+ \|[^\n]*\bthe other half\b", low, re.M): continue      # a mask or a colour: we watch her do the second half
         if re.search(pat, low): stop(w, why)
     if re.search(r"\b(squeez\w+\b(?! her eyes| her cheeks)|pump(s|ed|ing)?\b(?! (standing|with)))", low) and not re.search(r"\bdents?\b|goes down|pushes? (the pump |it )?down|presses the (white )?pump|already in (her|the) palm|never touched", low): stop("something is squeezed or pumped, but nothing gives way", "Jess: cream flowed out of an unpressed tube. Write the thumb, the dent, and when it stops")
     each = [len(x.split()) for x in re.split(r"[.!?]+", " ".join(said)) if x.strip()]

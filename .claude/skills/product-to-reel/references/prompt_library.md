@@ -1,8 +1,20 @@
-# The library of ready prompts
+# The ready prompts: the pattern for a new one
 
-**For an advert the words come from `selling.md`:** two thirds about the product, the product within 3 s, where to get it at the end. The moves of a prompt stay, the talk is new.
+**They are here to be read, not to be filled in** (owner, 1 January 2027: "to guide them, how a detailed prompt works. Not copy and paste the same thing"). Before you write the moves of a new advert, read the two that are nearest in pack and hands. `start.py` names them. What to learn from them:
 
-Seven real reels the owner picked, and four written after running adverts, taken apart move by move and written as prompts with open slots. `morning_drops` is `morning_steps` with a dropper. **The moves, the seconds and the order stay. The woman, the product, the words, the clothes and the room are swapped.** That is how a new video or a variation is made without starting again.
+| Look at | What it does |
+|---|---|
+| the first picture | every hand has a side of the picture, a job and a distance. Nothing is left for the model to choose |
+| the edit | one picture, one change, and a list of what stays |
+| the lines of a shot | one line, one job, its own time. Where the hand lands, what gives way, what stays on the skin |
+| CONTINUITY | where the pack is in which second, open or shut. What lies on her skin when |
+| the ends of the shots | a cut only where nothing has to go on |
+
+**Filled in again only for a version of an advert that works** (`memory.md`, `variations.md`).
+
+**For an advert the words come from `selling.md`:** two thirds about the product, the product within about 4 s, where to get it at the end. The moves of a prompt stay, the talk is new.
+
+Seven after real reels the owner picked, the others after running adverts, taken apart move by move. `morning_drops` is `morning_steps` with a dropper.
 
 | Prompt | Good for | The moves in short |
 |---|---|---|
@@ -14,20 +26,20 @@ Seven real reels the owner picked, and four written after running adverts, taken
 | `morning_steps` | patches, masks | pack, inside, one piece, one side, other side, ready, her voice laid over |
 | `morning_drops` | serum or oil with a dropper | reads the bottle, pulls out the dropper, a drop at the lens, one side, both sides, bottle, her voice laid over |
 | `cold_ball` | **advert,** eye serum with a metal ball | the ball touches her cheek and she flinches, ball at the lens, rolls under both eyes, both ring fingers pat, shut bottle |
-| `read_box` | **advert,** lash serum with a fine brush, box | the box at the lens with one line on it, she reads the back, one line at the roots of the lashes, tube and box |
-| `what_is_left` | **advert,** lash or brow serum with a fine brush | she points at her short lashes, the tube out of the glass with the toothbrush, one line on each side with a cut between, brush back in, three fingers, tube |
+| `read_box` | **advert,** lash serum with a fine brush, box | the box at the lens with one line on it, she reads the back, one line on the shut lid just above the lashes, tube and box |
+| `what_is_left` | **advert,** lash or brow serum with a fine brush | she points at her lashes, the tube out of the glass with the toothbrush, one line on each side with a cut between, brush back in, three fingers, tube |
 | `one_brow` | **advert,** brow clay, wax, soap, clear gel | one brow stands up, the other one hangs down, tin, a bit on the brush, the second brow is brushed up in one piece, a finger pushes against it, tin |
 | `only_looks` | balm, roller, stick | pack huge, tip, two strokes, pack, smile, no words |
 
-## How to use it
+## How to fill one in again, for a version
 
-1. `prompts.py list`, choose by what we can **see** with the product. `prompts.py slots <prompt>` shows what is needed.
-2. Copy `<skill>/prompts/examples/<prompt>.json` into the new job as `values.json` and change it. These are filled in completely, for products we invented. **New product:** the pack, the label, the texture and every sentence with a fact in it, from the facts of this product only. **New variation of the same product:** another prompt first, then another reason and another woman (`variations.md`). Only other words is not a variation.
+1. Which advert works? It has a yes or numbers in `made.py list`.
+2. Copy `values.json` of the advert that works into a new folder, write its name into `version_of`, and change the one thing this version is about.
    **Then one card for each idea and `different.py check`, before anything is paid** (`variations.md`). 27 December 2026: "a video call in three minutes" was made first and checked afterwards, and an older ad of ours already had "a work call in two minutes".
-3. `prompts.py fill <job>/values.json` writes the first picture, the edit and the video prompt, and checks them. It adds **one spare second** at the end (`video.md`, Numbers): a prompt with `length: 24` is made and paid with 25 s, the number stands in the first line of the video prompt. Fix a mistake in the prompt of the library, not only in the job.
+3. `prompts.py fill <job>/values.json` writes the first picture, the edit, the video prompt and the order for the video service, and checks them. Fix a mistake in the prompt of the library, not only in the job.
 4. First picture: the woman from Krea with `FIRST_PICTURE.txt`, then **one** edit with `EDIT.txt` and the product sheet. Two pictures go to the video model: this frame and the sheet. Nothing else: no pose picture, no voice sample, no second woman.
 5. **Compare before paying for the video:** the first picture beside the first picture of its original. Light, room, how near she is, skin. If one can tell which one is made, change it first.
-6. After the owner has seen the video: `prompts.py proven <prompt> yes|no "their words"`. **A "proven" prompt is always the first choice.** No proven one fits? A `draft` may be used, but the user hears it together with the price: "this one is new, nobody has judged it yet". (27 December 2026: the prompts for adverts are drafts, the owner has seen their videos and not said yes or no. Since 29 December `one_brow` is proven.)
+6. After the owner has seen the video: `made.py word <id> yes|no "their words"`.
 
 ## Can anybody tell?
 

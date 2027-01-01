@@ -2,7 +2,7 @@
 
 Contents: What she does instead of a cut · From where we see her · Where to cut, and why · Views for a prompt that is cut on purpose
 
-> **Read `unedited.md` first.** The owner asked for variety of angles, and later the same day for reels that feel unedited. Both go together only in one way: **the phone stands still and she makes the variety herself.** No cut to another view, no inserted hand or cheek. (For prompts written new. The ready prompts have a few near views of their own, leave them as they are.)
+> **Read `unedited.md` first.** The owner asked for variety of angles, and later the same day for reels that feel unedited. Both go together only in one way: **the phone stands still and she makes the variety herself.** After a cut she is in the same place, a little nearer or back home. Never another corner of the room, no inserted hand or cheek. (For prompts written new. The ready prompts have a few near views of their own, leave them as they are.)
 
 | Instead of a cut to ... | She does it, inside the piece | Words for the prompt |
 |---|---|---|
@@ -16,7 +16,7 @@ Two or three of these in 18 s. Each shot still starts with a CAMERA line, and it
 
 ## From where we see her: another view for every ad
 
-One view for the whole video, another one for the next ad. It goes into `scene.view`. **Never write "the phone stands": the model draws every phone it reads about.** Say from where we see her. **Decide it last:** first the buyer's moment, then what her hands do, then from where we see exactly these hands best. Another table is not another angle: the height, the side or the distance has to change.
+One view for the whole video, another one for the next ad. For a new woman `start.py` deals it (`scene`, eight views in `cards.json`), and it goes into her photo and into `first_picture`. **Never write "the phone stands": the model draws every phone it reads about.** Say from where we see her. It does not fit what her hands do? Then decide new: first the buyer's moment, then her hands, then from where we see exactly these hands best. Another table is not another angle: the height, the side or the distance has to change.
 
 | View | Sentence | Take it when | Risk |
 |---|---|---|---|
@@ -33,7 +33,7 @@ In all of them: her face is large in the first picture, both hands have room, an
 
 ## Where to cut, and why
 
-**A ready prompt keeps its own cuts.** A prompt written new, where she talks, has none, one or two, in the same view. No reason, no cut (owner, 25 December 2026). From 84 real talking reels, 833 cuts measured, 166 looked at one by one:
+**No reason, no cut** (owner, 25 December 2026). From 84 real talking reels, 833 cuts measured, 166 looked at one by one:
 
 | Reason | Share | What happens | On which word |
 |---|---|---|---|
@@ -48,7 +48,7 @@ The rest (16%) only takes out a breath. We do not do that, the voice stays whole
 
 **Never cut** between the product touching the skin and the third stroke, in a joke or its last word, while we read the name on the pack, from one close view to the next without coming home (allowed once, and in a ready prompt), to another room, light or clothes, or because "it is time for a cut".
 
-**Write it above the prompt,** `preflight.py` reads this table. If you cannot fill in "Why here", take the cut out:
+**Write it into `cuts` of the plan, `fill` puts it above the prompt,** `preflight.py` reads this table. If you cannot fill in "Why here", take the cut out:
 
 ```
 | Cut at | On the word | Reason | Why here |

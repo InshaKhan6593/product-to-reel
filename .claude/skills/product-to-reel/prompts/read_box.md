@@ -47,12 +47,12 @@ CAMERA: a little further away, her head and chest.
 SHOT 3 | 12.0-16.2s | how it goes on, the first eye
 CAMERA: nearer, her face fills the picture from the forehead to the chin.
 - 12.0 to 13.6 s: the hand at the left side of the picture holds the slim tube below her chin, the hand at the right side pulls the cap upwards out of it, the thin black stick with the tiny pointed brush comes out near to the lens, sharp. The brush stays in this hand at the right side.
-- 13.6 to 16.2 s: the same hand at the right side comes beside her temple, elbow out, her mouth stays free. She looks down, the lid of the eye at the right side of the picture is half shut, and the tiny brush draws one thin clear wet line on the skin right at the roots of her upper lashes, slowly from the inner corner to the outer corner. It does not stroke the lashes.
+- 13.6 to 16.2 s: the same hand at the right side comes beside her temple, elbow out, her mouth stays free. She shuts the eye at the right side of the picture completely and keeps it shut, her head quite still, the lashes lie down on her cheek and the bare lid above them is free. The tip of the tiny brush touches this lid at its outer corner, just above the lashes, and goes along it once, in one go, to the middle. A thin clear wet line stays on the lid. The hand goes away first, only then the eye opens.
 {NAME} goes on talking, her mouth clearly moving and never covered: "{SAY_3}"
 
 SHOT 4 | 16.2-20.6s | the other eye
 CAMERA: the same near view.
-- 16.2 to 19.2 s: after the cut the hand at the left side of the picture holds the brush. It draws the same thin wet line at the roots of the upper lashes of the eye at the left side of the picture, she turns this side to us.
+- 16.2 to 19.2 s: after the cut the hand at the left side of the picture holds the brush. She shuts the eye at the left side of the picture completely and keeps it shut. The tip of the brush touches this lid at its outer corner, just above the lashes, and goes along it once, in one go, to the middle. The hand goes away first, only then the eye opens, she turns this side to us.
 - 19.2 to 20.6 s: the brush goes down out of the picture, she blinks twice and looks at us.
 {NAME} goes on talking, her mouth clearly moving and never covered: "{SAY_4}"
 

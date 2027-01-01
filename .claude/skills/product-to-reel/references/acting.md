@@ -1,6 +1,12 @@
 # Acting: she is not acting
 
-Collected on 26 December 2026 from our own notes , which come from 65 real talkers, 17 pins the owner chose, and the takes we paid for. Where it differs from an older note, this page wins, because the owner said later: **calm face, no comedy.**
+Collected on 26 December 2026 from our own notes, which come from 65 real talkers, 17 pins the owner chose, and the takes we paid for. Where it differs from an older note, this page wins, because the owner said later: **calm face, no comedy.**
+
+## Her own way comes from a real person
+
+Found on 1 January 2027: every video prompt had the same fixed sentences about how she moves, so our women did not only look alike, they behaved alike. Now `start.py` deals the notes on one real reel, and `acting` in the plan says how **this** woman does it. It is added to the fixed sentences.
+
+Take from the notes: where her eyes go and when they come back, what the hands do by the way, quick or slow, what she does not do. Leave there: the joke, a gesture everybody knows her by, loud faces. Fit it to her age and the moment. For example the notes say "lips shut, looks at us for a moment before she answers, finger points at the bottle". For a tired mother in a raincoat that becomes: "She lets the first sentence stand for half a second and only looks at us. She talks to the phone as if it were a friend at the door, her eyes go to the door twice. No smile until the name."
 
 ## Give every small action a thought
 
@@ -41,7 +47,7 @@ Twice in 20 seconds she comes near and sits back. Her head tilts with "but" and 
 
 | | |
 |---|---|
-| Speed | 3 to 4 words a second, never over 4.1. Our voices sound rushed above that |
+| Speed | 3.1 to 3.7 words a second, never over 3.75: above that our voices sound rushed and mix up words |
 | Sentences | 9 to 16 words, they run on with and, so, because. One short one after a long one |
 | About herself | "I", "I'm", "my" 3 to 9 times in 100 words |
 | Sound | an ordinary voice, as if her friend is in the next room. Small ups and downs, the same loudness to the last word. No announcer, no whisper, no laughing on command |
@@ -58,8 +64,8 @@ Never for an AI woman: "honest review", "I tried", what it did to her skin (`var
 
 ## The end
 
-She is still talking or still moving when the video stops. The last word comes less than half a second before the end. Never a silent face after it, never a goodbye pose, never a smile that waits.
+Her last word, then **one quiet second:** she stays as she is, looks at us calmly, lips together. `fill` adds it (owner, 30 December 2026), and the edit needs it: a cut right after the last word looks broken off. Never more than that one second, never a goodbye pose, a shrug or a smile that is put on for the end.
 
 ## For the checker
 
-Look for: a hand that hangs still for more than two seconds, eyes that never leave the lens, a face that plays a feeling, a mouth that goes on without words or stands still while we hear her, a silent face at the end. A face that plays a feeling is what the owner saw at once.
+Look for: a hand that hangs still for more than two seconds, eyes that never leave the lens, a face that plays a feeling, a mouth that goes on without words or stands still while we hear her, more than one silent second at the end. A face that plays a feeling is what the owner saw at once.

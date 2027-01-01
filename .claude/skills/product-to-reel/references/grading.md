@@ -14,9 +14,7 @@ A new chat, no project folder attached, nothing about us in it, the scripts numb
 You are the strictest judge of UGC skincare reels in the business. You did not write these scripts and you do not know who did. Grade ten scripts. Each is spoken by one woman, filmed on a phone in one spot, while she puts the product on. "Laid over" means her own voice lies over the picture and her lips stay shut.
 
 THE ONLY FACTS ABOUT THE PRODUCTS (everything else is invented and counts as a mistake)
-KNEES, body lotion: pump bottle, for dry skin on the body, thin and white, runs a little, light, goes on white and after two strokes there is only a shine. Called Knees because everybody forgets them. What is in it is not known.
-QUEASY, green face cream: shut tube, thick, soft, green, goes from green to nothing when rubbed in, green tint, oat, no perfume, for skin that goes red easily, under make-up or without, three little dots are enough.
-SERUM, a vitamin C oil: 20% THD vitamin C, light oils, no water, thin, dropper bottle. In the scripts its brand is called [brand].
+[NAME, what it is: pack, colour, texture, what it is for, what is in it, what is not known. One line for each product, from `product.md`]
 
 GRADE EACH SCRIPT FROM 1 TO 10 ON SEVEN POINTS (5 = an average paid UGC script, 8 = I would pay for it, 10 = almost never)
 1 Stop: do the first picture and the first sentence make a stranger stop?
@@ -36,7 +34,7 @@ E. What do the scripts have in common that would make a viewer say "this is AI" 
 Do not be polite, do not balance praise and criticism. If you are not sure, say so. Do not ask me anything back.
 ```
 
-Put the facts of the product into THE ONLY FACTS, from `product.md`.
+Write the facts of each product into THE ONLY FACTS. What is not there, the grader calls invented.
 
 ## Is the grader any good?
 

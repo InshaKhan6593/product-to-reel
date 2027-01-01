@@ -1,5 +1,6 @@
 """Free: lifts a picture that came out too dark until her face has the brightness of the real ones (64), and takes a colour cast of a lamp back to the middle. Nothing is painted.
 Only what is as dark as her face is lifted. An arm or a hand near the camera is brighter already and stays, or lotion on it disappears (KNEES, 26 December 2026).   python lift.py in.png out.png"""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import sys, cv2, numpy as np
 sys.path.insert(0, __file__.rsplit("lift.py", 1)[0] or ".")
 import realcheck as C, mediapipe as mp

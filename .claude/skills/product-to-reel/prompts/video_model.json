@@ -1,0 +1,18 @@
+{
+ "about": "The one place for the video model. Another model: change it here, and the page references/video.md. prompts.py fill writes VIDEO_JOB.json from it",
+ "name": "HappyWan",
+ "endpoint_id": "alibaba/happy-wan/reference-to-video",
+ "input": {
+  "resolution": "720p",
+  "aspect_ratio": "9:16",
+  "audio": true
+ },
+ "seconds": [
+  2,
+  45
+ ],
+ "prompt_max": 25000,
+ "usd_a_second": 0.05,
+ "usd_a_second_without_discount": 0.1,
+ "looked_up": "2027-01-01"
+}

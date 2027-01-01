@@ -1,4 +1,5 @@
 """How red is the skin? Cheeks, nose and lips against her own forehead and neck, 0 = same colour.   python scripts/redness.py picture ..."""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).parent))
 import angles as A, cv2, numpy as np, mediapipe as mp
 CH, NO, FO, LI = [50, 280, 205, 425, 117, 346], [4, 5, 45, 275], [151, 9, 108, 337, 69, 299], [17, 314, 84, 13, 85, 315]

@@ -1,4 +1,5 @@
 """Finds the cuts of a video, also small jump cuts.   python cuts.py <video> ..."""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import subprocess, sys
 import numpy as np
 

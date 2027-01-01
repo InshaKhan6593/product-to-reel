@@ -103,7 +103,7 @@ The owner: "the captioning seems too simple". So the captions of ten reels with 
 
 **The six quieter ones:**
 
-See all ten on your own take: `edit_reel.py try` makes one picture of them. Older examples, only in the project of the owner: `examples/edit_ten_styles.jpg`.
+See all ten on your own take: `edit_reel.py try` makes one picture of them.
 
 | Style | Looks like | Choose it for | Real models |
 |---|---|---|---|

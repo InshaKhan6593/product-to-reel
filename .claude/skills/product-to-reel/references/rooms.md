@@ -20,12 +20,25 @@ The owner, 26 December 2026: "in the reels I have seen many things, neon light, 
 
 **The rule behind it: her face is always normally bright, only the room changes.** So "dim light" never means a dim face.
 
+- **For an advert `start.py` deals home, light and view,** none of the last ones, and the room is measured afterwards. The tool below is for women made without an advert, or when you look for an idea.
 - `python <skill>/scripts/setting.py suggest --when evening` gives whole real settings that our last pictures did not have, with a sentence for the picture model. `find`, `log` and `used` like the other tools. The data: `settings.jsonl`, 59 real settings in one form (light, room, behind her, clothes, hair, hands, when, what makes it special).
-- About one of three women gets a special light. The time of day and the script decide which one: tired and night, morning and sun. Coloured light is rare, use it when the script has a reason.
+- About one of three real ones has a special light. Coloured light is rare, use it when the script has a reason.
 - **Mix:** light and room from one line, clothes and hair from another. A whole line is one creator, and we do not copy creators.
 - **A lamp that is named gets painted.** "One small white light stands in front of her face" put a bulb into the picture. Write that the light comes from the front and that the lamp is not in the picture.
 - "Golden", "glows" and "yellow" together made orange walls. Write "a quiet yellow brown, not orange".
 - Tried once each with Krea 3 (`characters/real_light/round2.jpg`): dark room, warm lamp, low sun, lilac glow. All four lights came out at the first try, the faces a little dark. **Count on that with Krea:** also with "her face is normally bright" the face came out at 40 to 51 instead of 64 (KNEES, three pictures). `scripts/lift.py` lifts only what is too dark, for free. Look at a near arm or hand afterwards, lotion must stay visible on it.
+
+## Depth
+
+The owner, 1 January 2027: "the background, there is no depth, there is a plain wall. Why is this happening?" It was us: "behind her only a plain wall" stood in the prompts, to have room for text, and the one edit afterwards keeps the room as it is. Real rooms of adverts that run for months have three distances, also when they are simple:
+
+- **At her shoulder,** big and soft: the edge of a lampshade, a door frame, the back of a chair, a towel.
+- **Two metres behind her:** what she lives with. A bed not made, a shelf, a dressing table with bottles, a kitchen counter.
+- **Further back, a way out:** an open door with light from the next room, a window, stairs, the end of a hallway. This is what makes a picture deep.
+
+How to say it: she sits **away from the wall**, in the room and not against it. Name the three distances from near to far, each with one thing. Say how bright it is: "the walls are as light as her face", "the whole room is clearly lit". **Not "a little darker than she is":** this sentence stood here, and two thirds of sixteen new women sat in a nearly black room (18 of 100, real reels 50). A phone blurs a little, not like a portrait camera. One side of the room brighter than the other. Nothing matches, nothing is arranged, no words on things, no mirror, no people.
+
+**Text does not need a wall.** It stands on the darker part of the room, above her hair or on her top. A plain wall stays for about one of seven women, or when her face fills the picture.
 
 ## Where real creators film
 
@@ -51,7 +64,7 @@ python <skill>/scripts/look.py suggest --time evening --hair "dark blonde"      
 python <skill>/scripts/look.py log "<video name>" stairs claw_clip        after the owner's yes
 ```
 
-Clothes come from `outfit.py`. The place must fit the time of day and the product: no car for a cleanser. **The prompt itself is written by `look.py write`** (`people.md`). `look.py suggest` prints a prompt too, in an older form with the same light everywhere, only the app still uses it: take the place and the small things from it, not the text.
+Clothes come from `outfit.py`. The place must fit the time of day and the product: no car for a cleanser. **The prompt itself is written by `prompts.py fill`.** `look.py suggest` prints one too, in an older form with the same light everywhere: take the place and the small things from it, not the text.
 
 ## Words for places and hair that went wrong
 

@@ -6,6 +6,7 @@
 
 scan writes library.json: one line for each video. "fits" = her face is there, her lips move with the words, her hands are on her face while she talks.
 For study only. Never publish these videos and never send a creator's picture, voice or words to a model."""
+import sys as _s; _s.argv[1:2] in (["--help"], ["-h"]) and (_s.stdout.reconfigure(encoding="utf-8"), print(__doc__), _s.exit())
 import json, os, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path

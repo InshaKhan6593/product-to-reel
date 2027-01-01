@@ -34,7 +34,7 @@ def search(a):
         fi, fo = d / f"search_{i}_input.json", d / f"search_{i}.json"; save(fi, q)
         r = subprocess.run([sys.executable, str(HERE / "apify.py"), ACTOR, str(fi), str(fo), str(round(cap / len(a.words), 4))], capture_output=True, text=True, encoding="utf-8", errors="replace")
         print(w, "|", (r.stdout or r.stderr).strip()[:200], flush=True); return load(fo) if r.returncode == 0 and fo.exists() else []
-    with ThreadPoolExecutor(4) as pool: rows = [r for L in pool.map(one, enumerate(a.words, 1)) for r in L]
+    with ThreadPoolExecutor(3) as pool: rows = [r for L in pool.map(one, enumerate(a.words, 1)) for r in L]      # the free Apify plan allows 5 runs at once, gap.py starts TikTok and Instagram beside these (1 January 2027: Instagram was refused)
     seen, out = set(), []
     for r in rows:
         v = (r.get("video") or {}).get("url") or r.get("bestMediaUrl")
